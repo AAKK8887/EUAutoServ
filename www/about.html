@@ -90,6 +90,27 @@
 				<div class="row">
 					<div class="grid_12">
 						<header>
+							<h3>PROJECTS</h3>
+						</header>
+					</div>
+				</div>
+				<div class="row">
+					<div class="grid_12">
+						<div class="project-slideshow">
+							<div class="project-slideshow-frame">
+								<img id="project-slide-image" src="ProjectImages/Proj1/WhatsApp%20Image%202026-05-20%20at%2011.14.19%20AM%20%281%29.jpeg" alt="A&amp;E Auto Services project showcase">
+							</div>
+							<div class="project-slideshow-controls">
+								<button type="button" class="project-slide-btn" data-direction="prev" aria-label="Previous project image">&#8249;</button>
+								<div class="project-slide-caption" id="project-slide-caption">Project showcase</div>
+								<button type="button" class="project-slide-btn" data-direction="next" aria-label="Next project image">&#8250;</button>
+							</div>
+						</div>
+					</div>
+				</div>
+				<div class="row">
+					<div class="grid_12">
+						<header>
 							<h3>Why Choose Us?</h3>
 						</header>
 					</div>
@@ -156,6 +177,7 @@
 			</div>
 		</div>
 	</footer>
+	<script src="ProjectImages/project-images-manifest.js"></script>
 	<script>
 		$(document).ready(function() {
 			if ($('html').hasClass('desktop')) {
@@ -172,6 +194,58 @@
 				verticalOffset: 20
 			});
 			}
+		});
+		$(document).ready(function() {
+			var projectBase = 'ProjectImages/';
+			var projectImages = [];
+			var projectCaptions = [];
+			var projectIndex = 0;
+			var $slideImage = $('#project-slide-image');
+			var $slideCaption = $('#project-slide-caption');
+
+			function captionFromPath(relativePath) {
+				var fileName = relativePath.split('/').pop() || relativePath;
+				return fileName.replace(/\.[^.]+$/, '').replace(/[_-]+/g, ' ').replace(/\s+/g, ' ').trim();
+			}
+
+			function showProjectSlide(index) {
+				if (!projectImages.length) {
+					return;
+				}
+				projectIndex = (index + projectImages.length) % projectImages.length;
+				$slideImage.attr('src', projectImages[projectIndex]).attr('alt', projectCaptions[projectIndex]);
+				$slideCaption.text(projectCaptions[projectIndex]);
+			}
+
+			function loadProjectImages() {
+				var manifestImages = (window.projectImageList || [])
+					.filter(function(item) {
+						return /\.(jpg|jpeg|png|webp)$/i.test(item);
+					})
+					.map(function(item) {
+						return projectBase + item.replace(/^ProjectImages\//, '');
+					});
+				projectImages = manifestImages;
+				projectCaptions = manifestImages.map(function(item) {
+					return captionFromPath(item);
+				});
+				if (!projectImages.length) {
+					$slideCaption.text('No project images available');
+					return;
+				}
+				showProjectSlide(0);
+			}
+
+			loadProjectImages();
+
+			$('.project-slide-btn').on('click', function() {
+				var direction = $(this).data('direction') === 'next' ? 1 : -1;
+				showProjectSlide(projectIndex + direction);
+			});
+
+			setInterval(function() {
+				showProjectSlide(projectIndex + 1);
+			}, 5000);
 		});
 	</script>
 </body>
