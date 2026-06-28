@@ -1,0 +1,88 @@
+Return-Path: <>
+Delivered-To: awlj2rhpkbeo@p3plzcpnl504458.prod.phx3.secureserver.net
+Received: from p3plzcpnl504458.prod.phx3.secureserver.net
+	by p3plzcpnl504458.prod.phx3.secureserver.net with LMTP
+	id qNjKHQ2MPGcIeSkAR1AwtA
+	(envelope-from <>)
+	for <awlj2rhpkbeo@p3plzcpnl504458.prod.phx3.secureserver.net>; Tue, 19 Nov 2024 06:01:01 -0700
+Return-path: <>
+Envelope-to: awlj2rhpkbeo@p3plzcpnl504458.prod.phx3.secureserver.net
+Delivery-date: Tue, 19 Nov 2024 06:01:01 -0700
+Received: from mailnull by p3plzcpnl504458.prod.phx3.secureserver.net with local (Exim 4.96.2)
+	id 1tDNqn-00BQxc-1H
+	for awlj2rhpkbeo@p3plzcpnl504458.prod.phx3.secureserver.net;
+	Tue, 19 Nov 2024 06:01:01 -0700
+X-Failed-Recipients: aandeautoservices@gmail.com
+Auto-Submitted: auto-replied
+From: Mail Delivery System <Mailer-Daemon@p3plzcpnl504458.prod.phx3.secureserver.net>
+To: awlj2rhpkbeo@p3plzcpnl504458.prod.phx3.secureserver.net
+References: <E1tDNqe-00BQql-0d@p3plzcpnl504458.prod.phx3.secureserver.net>
+Content-Type: multipart/report; report-type=delivery-status; boundary=1732021261-eximdsn-2013897687
+MIME-Version: 1.0
+Subject: Mail delivery failed: returning message to sender
+Message-Id: <E1tDNqn-00BQxc-1H@p3plzcpnl504458.prod.phx3.secureserver.net>
+Date: Tue, 19 Nov 2024 06:01:01 -0700
+
+--1732021261-eximdsn-2013897687
+Content-type: text/plain; charset=us-ascii
+
+This message was created automatically by mail delivery software.
+
+A message that you sent could not be delivered to one or more of its
+recipients. This is a permanent error. The following address(es) failed:
+
+  aandeautoservices@gmail.com
+    host p3nlsmtpcp01-v01.prod.phx3.secureserver.net [132.148.124.48]
+    SMTP error from remote mail server after end of data:
+    552 5.2.0 DNqnthHL1Z6Va :: CPANEL :: Message rejected for spam or virus content ::
+    Please include this entire message when contacting support ::
+    v=2.4 cv=a4vK9VSF c=1 sm=1 tr=0 ts=673c8c0d p=2rQ0jDU8AAAA:8 a=PmUVwodwzGgKWxOWrceu6w==:117 a=IkcTkHD0fZMA:10 a=y5A_WunHNMoA:10 a=VlfZXiiP6vEA:10 a=5KLPUuaC_9wA:10 a=Z0heYLeZHg2rXw9ntyMA:9 a=QEXdDO2ut3YA:10 a=IfQigE9UATZ2lYRvDvpw:22 a=hjl5UubdSQa_TZVe3NUc:22 a=k86zLkR7R1vvAYd50Eb7:22 ::
+    100.00
+
+--1732021261-eximdsn-2013897687
+Content-type: message/delivery-status
+
+Reporting-MTA: dns; p3plzcpnl504458.prod.phx3.secureserver.net
+
+Action: failed
+Final-Recipient: rfc822;aandeautoservices@gmail.com
+Status: 5.0.0
+Remote-MTA: dns; p3nlsmtpcp01-v01.prod.phx3.secureserver.net
+Diagnostic-Code: smtp; 552 5.2.0 DNqnthHL1Z6Va :: CPANEL :: Message rejected for spam or virus content :: Please include this entire message when contacting support :: v=2.4 cv=a4vK9VSF c=1 sm=1 tr=0 ts=673c8c0d p=2rQ0jDU8AAAA:8 a=PmUVwodwzGgKWxOWrceu6w==:117 a=IkcTkHD0fZMA:10 a=y5A_WunHNMoA:10 a=VlfZXiiP6vEA:10 a=5KLPUuaC_9wA:10 a=Z0heYLeZHg2rXw9ntyMA:9 a=QEXdDO2ut3YA:10 a=IfQigE9UATZ2lYRvDvpw:22 a=hjl5UubdSQa_TZVe3NUc:22 a=k86zLkR7R1vvAYd50Eb7:22 :: 100.00
+
+--1732021261-eximdsn-2013897687
+Content-type: message/rfc822
+
+Return-path: <awlj2rhpkbeo@p3plzcpnl504458.prod.phx3.secureserver.net>
+Received: from awlj2rhpkbeo by p3plzcpnl504458.prod.phx3.secureserver.net with local (Exim 4.96.2)
+	(envelope-from <awlj2rhpkbeo@p3plzcpnl504458.prod.phx3.secureserver.net>)
+	id 1tDNqe-00BQql-0d
+	for aandeautoservices@gmail.com;
+	Tue, 19 Nov 2024 06:01:01 -0700
+To: aandeautoservices@gmail.com
+Subject: =?utf-8?Q?A_message_from_your_site_visitor_Adelia_Nason?=
+X-PHP-Script: europeanautoserv.com/bat/MailHandler.php for 36.255.41.105
+X-PHP-Filename: /home/awlj2rhpkbeo/public_html/bat/MailHandler.php REMOTE_ADDR: 36.255.41.105
+From: 
+Mime-Version: 1.0
+X-Mailer: Php_libMail_v_2.0(webi.ru)
+Content-Type: text/plain; charset=utf-8
+Content-Transfer-Encoding: base64
+Message-Id: <E1tDNqe-00BQql-0d@p3plzcpnl504458.prod.phx3.secureserver.net>
+Date: Tue, 19 Nov 2024 06:00:52 -0700
+X-BRAND: GoDaddy
+X-PRODUCT: cpanel-shz
+X-ENVIRONMENT: prod
+
+VmlzaXRvcjogQWRlbGlhIE5hc29uCgpFbWFpbCBBZGRyZXNzOiBhZGVsaWFAY3J5c3RhbGxjbGVh
+cmNyZXcuY29tCgpQaG9uZSBOdW1iZXI6IDkwNDgzMTg2OTIKCk1lc3NhZ2U6IEkgYW0gbG9jYWwg
+YW5kIHdvdWxkIGxvdmUgYW4gb3Bwb3J0dW5pdHkgdG8gcHJvdmlkZSB5b3Ugd2l0aCBhIHByb2Zl
+c3Npb25hbCBjbGVhbmluZyBxdW90ZS4gV2XigJlyZSB3b3JraW5nIHdpdGggc2V2ZXJhbCBmYWNp
+bGl0aWVzIGluIHlvdXIgYXJlYSBhbmQgZXZlcnlvbmUgc2VlbXMgdG8gbG92ZSBvdXIgd29yayBi
+ZWNhdXNlIG9mIG91ciBhdHRlbnRpb24gdG8gZGV0YWlsLiBBcmUgeW91IGZyZWUgZm9yIGEgcXVp
+Y2sgMTAtbWludXRlIGNhbGwgdGhpcyB3ZWVrPwoKSGF2ZSBhIGdyZWF0IGRheSEKCkFkZWxpYSBO
+YXNvbgpQcmVzaWRlbnQKQ3J5c3RhbCBDbGVhciBDcmV3CmFkZWxpYUBjcnlzdGFsbGNsZWFyY3Jl
+dy5jb20KClJlc3BvbmQgd2l0aCBzdG9wIHRvIG9wdG91dC4K
+
+
+--1732021261-eximdsn-2013897687--

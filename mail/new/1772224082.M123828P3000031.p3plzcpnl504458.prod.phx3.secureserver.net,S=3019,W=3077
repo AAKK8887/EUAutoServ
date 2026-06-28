@@ -1,0 +1,58 @@
+Return-Path: <>
+Delivered-To: awlj2rhpkbeo@p3plzcpnl504458.prod.phx3.secureserver.net
+Received: from p3plzcpnl504458.prod.phx3.secureserver.net
+	by p3plzcpnl504458.prod.phx3.secureserver.net with LMTP
+	id WIhKAlL+oWnfxi0AR1AwtA
+	(envelope-from <>)
+	for <awlj2rhpkbeo@p3plzcpnl504458.prod.phx3.secureserver.net>; Fri, 27 Feb 2026 13:28:02 -0700
+Return-path: <>
+Envelope-to: awlj2rhpkbeo@p3plzcpnl504458.prod.phx3.secureserver.net
+Delivery-date: Fri, 27 Feb 2026 13:28:02 -0700
+Received: from mailnull by p3plzcpnl504458.prod.phx3.secureserver.net with local (Exim 4.99.1)
+	id 1vw4RN-0000000CaVA-3IfK
+	for awlj2rhpkbeo@p3plzcpnl504458.prod.phx3.secureserver.net;
+	Fri, 27 Feb 2026 13:28:01 -0700
+Auto-Submitted: auto-replied
+From: Mail Delivery System <Mailer-Daemon@p3plzcpnl504458.prod.phx3.secureserver.net>
+To: awlj2rhpkbeo@p3plzcpnl504458.prod.phx3.secureserver.net
+References: <E1vw4RM-0000000CaU4-33Fx@p3plzcpnl504458.prod.phx3.secureserver.net>
+Subject: Mail failure - rejected by local scanning code
+Message-Id: <E1vw4RN-0000000CaVA-3IfK@p3plzcpnl504458.prod.phx3.secureserver.net>
+Date: Fri, 27 Feb 2026 13:28:01 -0700
+
+A message that you sent was rejected by the local scanning code that
+checks incoming messages on this system. The following error was given:
+
+  This message was classified as SPAM and may not be delivered
+
+------ This is a copy of your message, including all the headers. ------
+
+Received: from awlj2rhpkbeo by p3plzcpnl504458.prod.phx3.secureserver.net with local (Exim 4.99.1)
+	(envelope-from <awlj2rhpkbeo@p3plzcpnl504458.prod.phx3.secureserver.net>)
+	id 1vw4RM-0000000CaU4-33Fx
+	for aandeautoservices@gmail.com;
+	Fri, 27 Feb 2026 13:28:00 -0700
+To: aandeautoservices@gmail.com
+Subject: =?utf-8?Q?A_message_from_your_site_visitor_Anna_MacLeod?=
+From: 
+Mime-Version: 1.0
+X-Mailer: Php_libMail_v_2.0(webi.ru)
+Content-Type: text/plain; charset=utf-8
+Content-Transfer-Encoding: base64
+Message-Id: <E1vw4RM-0000000CaU4-33Fx@p3plzcpnl504458.prod.phx3.secureserver.net>
+Date: Fri, 27 Feb 2026 13:28:00 -0700
+
+VmlzaXRvcjogQW5uYSBNYWNMZW9kCgpFbWFpbCBBZGRyZXNzOiBhbm5hQHN1bW1pdHNoaW5lY2xl
+YW5pbmcuY29tCgpQaG9uZSBOdW1iZXI6IDkwNDg3NTAyMjcKCk1lc3NhZ2U6IElmIHlvdXIgY3Vy
+cmVudCBjbGVhbmluZyBzZXJ2aWNlIGlzIGZhbGxpbmcgc2hvcnQgb2YgeW91ciBleHBlY3RhdGlv
+bnMsIGl0J3MgdGltZSB0byBjb25zaWRlciBhIHJlZnJlc2hpbmcgY2hhbmdlLiBXZSBzcGVjaWFs
+aXplIGluIHByb3ZpZGluZyB0b3Atbm90Y2ggY29tbWVyY2lhbCBjbGVhbmluZyBzZXJ2aWNlcyB0
+aGF0IGdvIGJleW9uZCB0aGUgb3JkaW5hcnkuIFdlIHVuZGVyc3RhbmQgdGhlIGltcG9ydGFuY2Ug
+b2YgYSBjbGVhbiBhbmQgaW52aXRpbmcgd29ya3BsYWNlLCBub3Qgb25seSBmb3IgeW91ciBlbXBs
+b3llZXMnIHdlbGwtYmVpbmcgYnV0IGFsc28gZm9yIGNyZWF0aW5nIGEgcG9zaXRpdmUgaW1wcmVz
+c2lvbiBvbiBjbGllbnRzIGFuZCB2aXNpdG9ycy4gRG9uJ3Qgc2V0dGxlIGZvciBzdWJwYXIgY2xl
+YW5pbmcgYW55IGxvbmdlci4gTWF5IEkgZ2l2ZSB5b3UgbW9yZSBpbmZvcm1hdGlvbiBhbmQgYSBu
+by1vYmxpZ2F0aW9uIHF1b3RlPwoKVGhhbmsgeW91IGZvciB5b3VyIHRpbWUsCgpBbm5hIE1hY0xl
+b2QKU2FsZXMgJiBTZXJ2aWNlClN1bW1pdCBTaGluZSBDbGVhbmluZwphbm5hQHN1bW1pdHNoaW5l
+Y2xlYW5pbmcuY29tCgpSZXNwb25kIHdpdGggc3RvcCB0byBvcHRvdXQuCg==
+

@@ -1,0 +1,60 @@
+Return-Path: <>
+Delivered-To: awlj2rhpkbeo@p3plzcpnl504458.prod.phx3.secureserver.net
+Received: from p3plzcpnl504458.prod.phx3.secureserver.net
+	by p3plzcpnl504458.prod.phx3.secureserver.net with LMTP
+	id KKeyMumwC2lZhg8AR1AwtA
+	(envelope-from <>)
+	for <awlj2rhpkbeo@p3plzcpnl504458.prod.phx3.secureserver.net>; Wed, 05 Nov 2025 13:17:45 -0700
+Return-path: <>
+Envelope-to: awlj2rhpkbeo@p3plzcpnl504458.prod.phx3.secureserver.net
+Delivery-date: Wed, 05 Nov 2025 13:17:45 -0700
+Received: from mailnull by p3plzcpnl504458.prod.phx3.secureserver.net with local (Exim 4.98.2)
+	id 1vGjwv-00000004Ghf-3DpK
+	for awlj2rhpkbeo@p3plzcpnl504458.prod.phx3.secureserver.net;
+	Wed, 05 Nov 2025 13:17:45 -0700
+Auto-Submitted: auto-replied
+From: Mail Delivery System <Mailer-Daemon@p3plzcpnl504458.prod.phx3.secureserver.net>
+To: awlj2rhpkbeo@p3plzcpnl504458.prod.phx3.secureserver.net
+References: <E1vGjwu-00000004GhM-3c3y@p3plzcpnl504458.prod.phx3.secureserver.net>
+Subject: Mail failure - rejected by local scanning code
+Message-Id: <E1vGjwv-00000004Ghf-3DpK@p3plzcpnl504458.prod.phx3.secureserver.net>
+Date: Wed, 05 Nov 2025 13:17:45 -0700
+
+A message that you sent was rejected by the local scanning code that
+checks incoming messages on this system. The following error was given:
+
+  This message was classified as SPAM and may not be delivered
+
+------ This is a copy of your message, including all the headers. ------
+
+Received: from awlj2rhpkbeo by p3plzcpnl504458.prod.phx3.secureserver.net with local (Exim 4.98.2)
+	(envelope-from <awlj2rhpkbeo@p3plzcpnl504458.prod.phx3.secureserver.net>)
+	id 1vGjwu-00000004GhM-3c3y
+	for aandeautoservices@gmail.com;
+	Wed, 05 Nov 2025 13:17:44 -0700
+To: aandeautoservices@gmail.com
+Subject: =?utf-8?Q?A_message_from_your_site_visitor_Jai_Jensen?=
+From: 
+Mime-Version: 1.0
+X-Mailer: Php_libMail_v_2.0(webi.ru)
+Content-Type: text/plain; charset=utf-8
+Content-Transfer-Encoding: base64
+Message-Id: <E1vGjwu-00000004GhM-3c3y@p3plzcpnl504458.prod.phx3.secureserver.net>
+Date: Wed, 05 Nov 2025 13:17:44 -0700
+
+VmlzaXRvcjogSmFpIEplbnNlbgoKRW1haWwgQWRkcmVzczogamFpLmplbnNlbkB5YWhvby5jb20K
+ClBob25lIE51bWJlcjogOTA0ODA2MTk5MwoKTWVzc2FnZTogSGVsbG8sIApJJ20gbG9va2luZyB0
+byBxdW90ZSBzb21lIHdvcmsuIEkgaGF2ZSBhIDIwMTUgVlcgSmV0dGEgVERJIHdpdGggdGhlIG1h
+bnVhbCB0cmFuc21pc3Npb24uIEl0IGhhcyAxNTBLIG1pbGVzIGFuZCBuZWVkcyBzb21lIHNjaGVk
+dWxlZCBzZXJ2aWNlIHBlcmZvcm1lZC4gVGhlIHdvcmsgSSBuZWVkIHBlcmZvcm1lZCBpcyBhcyBm
+b2xsb3dzLiAKCkNvbXBsZXRlIFdhdGVyIFB1bXAgYW5kIFRpbWluZyBCZWx0IFNlcnZpY2UgKHdh
+dGVyIHB1bXAsIHRoZXJtb3N0YXQsIHRpbWluZyBiZWx0LCB0ZW5zaW9uZXJzLCBjb29sYW50LCBl
+dGMuKQpIaWdoIFByZXNzdXJlIEZ1ZWwgUHVtcCBDaGFuZ2UgKHRoaXMgaGFzIG5vdCBnb25lIGJh
+ZCwgZnVlbCBzeXN0ZW0gcnVucyB3ZWxsLCBqdXN0IHRyeWluZyB0byBiYWxhbmNlIHJpc2sgd2l0
+aCB3aGF0IGlzIHBvd2VyZWQgYnkgdGhlIHRpbWluZyBiZWx0IHdoaWxlIHRoZSB0aW1pbmcgYmVs
+dCBpcyBiZWluZyByZXBsYWNlZCkKT2lsIFB1bXAgYmVsdCBjaGFuZ2VkICh3ZXQgYmVsdCwgY2hh
+bmdlZCB3aGlsZSB0aW1pbmcgYmVsdCBpcyBiZWluZyBjaGFuZ2VkKSAKTWFudWFsIFRyYW5zbWlz
+c2lvbiBHZWFyIE9pbCBjaGFuZ2VkCk1vdG9yIG9pbCBhbmQgZmlsdGVyIENoYW5nZSAKCkkgbGl2
+ZSBpbiBTdC4gQXVndXN0aW5lIGFuZCBJIGNvdWxkIGJyaW5nIGluIHRoZSB2ZWhpY2xlIGFzIGVh
+cmx5IGFzIHRoaXMgRnJpZGF5LiAKClJlZ2FyZHMsIApKLiBKZW5lc2VuCg==
+

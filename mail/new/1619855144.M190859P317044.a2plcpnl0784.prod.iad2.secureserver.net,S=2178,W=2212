@@ -1,0 +1,34 @@
+Return-Path: <root@a2plcpnl0784.prod.iad2.secureserver.net>
+Delivered-To: awlj2rhpkbeo@a2plcpnl0784.prod.iad2.secureserver.net
+Received: from a2plcpnl0784.prod.iad2.secureserver.net
+	by a2plcpnl0784.prod.iad2.secureserver.net with LMTP
+	id GCpjCigHjWB01gQAxtUuXg
+	(envelope-from <root@a2plcpnl0784.prod.iad2.secureserver.net>)
+	for <awlj2rhpkbeo@a2plcpnl0784.prod.iad2.secureserver.net>; Sat, 01 May 2021 00:45:44 -0700
+Return-path: <root@a2plcpnl0784.prod.iad2.secureserver.net>
+Envelope-to: awlj2rhpkbeo@a2plcpnl0784.prod.iad2.secureserver.net
+Delivery-date: Sat, 01 May 2021 00:45:44 -0700
+Received: from awlj2rhpkbeo by a2plcpnl0784.prod.iad2.secureserver.net with local (Exim 4.93)
+	(envelope-from <root@a2plcpnl0784.prod.iad2.secureserver.net>)
+	id 1lckJs-001NXz-48
+	for awlj2rhpkbeo@a2plcpnl0784.prod.iad2.secureserver.net; Sat, 01 May 2021 00:45:44 -0700
+From: root@a2plcpnl0784.prod.iad2.secureserver.net (Cron Daemon)
+To: awlj2rhpkbeo@a2plcpnl0784.prod.iad2.secureserver.net
+Subject: Cron <awlj2rhpkbeo@a2plcpnl0784> "/home/awlj2rhpkbeo/.acme.sh"/acme.sh --cron --home "/home/awlj2rhpkbeo/.acme.sh" > /dev/null
+Content-Type: text/plain; charset=UTF-8
+Auto-Submitted: auto-generated
+X-Cron-Env: <LANG=en_US.UTF-8>
+X-Cron-Env: <SHELL=/usr/local/cpanel/bin/jailshell>
+X-Cron-Env: <HOME=/home/awlj2rhpkbeo>
+X-Cron-Env: <PATH=/usr/bin:/bin>
+X-Cron-Env: <LOGNAME=awlj2rhpkbeo>
+X-Cron-Env: <USER=awlj2rhpkbeo>
+Message-Id: <E1lckJs-001NXz-48@a2plcpnl0784.prod.iad2.secureserver.net>
+Date: Sat, 01 May 2021 00:45:44 -0700
+
+[Sat May  1 00:45:22 MST 2021] aandeautoservices.com:Verify error:The key authorization file from the server did not match this challenge 
+[Sat May  1 00:45:22 MST 2021] Please check log file for more details: /home/awlj2rhpkbeo/.acme.sh/acme.sh.log
+[Sat May  1 00:45:23 MST 2021] Error renew aandeautoservices.com.
+[Sat May  1 00:45:43 MST 2021] asianandeuropeanautoservices.com:Verify error:The key authorization file from the server did not match this challenge 
+[Sat May  1 00:45:43 MST 2021] Please check log file for more details: /home/awlj2rhpkbeo/.acme.sh/acme.sh.log
+[Sat May  1 00:45:44 MST 2021] Error renew asianandeuropeanautoservices.com.

@@ -1,0 +1,50 @@
+Return-Path: <>
+Delivered-To: awlj2rhpkbeo@p3plzcpnl504458.prod.phx3.secureserver.net
+Received: from p3plzcpnl504458.prod.phx3.secureserver.net
+	by p3plzcpnl504458.prod.phx3.secureserver.net with LMTP
+	id oPH2K9acTWnABTAAR1AwtA
+	(envelope-from <>)
+	for <awlj2rhpkbeo@p3plzcpnl504458.prod.phx3.secureserver.net>; Thu, 25 Dec 2025 13:21:42 -0700
+Return-path: <>
+Envelope-to: awlj2rhpkbeo@p3plzcpnl504458.prod.phx3.secureserver.net
+Delivery-date: Thu, 25 Dec 2025 13:21:42 -0700
+Received: from mailnull by p3plzcpnl504458.prod.phx3.secureserver.net with local (Exim 4.98.2)
+	id 1vYrqA-0000000DDt7-2aYm
+	for awlj2rhpkbeo@p3plzcpnl504458.prod.phx3.secureserver.net;
+	Thu, 25 Dec 2025 13:21:42 -0700
+Auto-Submitted: auto-replied
+From: Mail Delivery System <Mailer-Daemon@p3plzcpnl504458.prod.phx3.secureserver.net>
+To: awlj2rhpkbeo@p3plzcpnl504458.prod.phx3.secureserver.net
+References: <E1vYrq9-0000000DDsv-2oaS@p3plzcpnl504458.prod.phx3.secureserver.net>
+Subject: Mail failure - rejected by local scanning code
+Message-Id: <E1vYrqA-0000000DDt7-2aYm@p3plzcpnl504458.prod.phx3.secureserver.net>
+Date: Thu, 25 Dec 2025 13:21:42 -0700
+
+A message that you sent was rejected by the local scanning code that
+checks incoming messages on this system. The following error was given:
+
+  This message was classified as SPAM and may not be delivered
+
+------ This is a copy of your message, including all the headers. ------
+
+Received: from awlj2rhpkbeo by p3plzcpnl504458.prod.phx3.secureserver.net with local (Exim 4.98.2)
+	(envelope-from <awlj2rhpkbeo@p3plzcpnl504458.prod.phx3.secureserver.net>)
+	id 1vYrq9-0000000DDsv-2oaS
+	for aandeautoservices@gmail.com;
+	Thu, 25 Dec 2025 13:21:41 -0700
+To: aandeautoservices@gmail.com
+Subject: =?utf-8?Q?A_message_from_your_site_visitor_Gordon_S?=
+From: 
+Mime-Version: 1.0
+X-Mailer: Php_libMail_v_2.0(webi.ru)
+Content-Type: text/plain; charset=utf-8
+Content-Transfer-Encoding: base64
+Message-Id: <E1vYrq9-0000000DDsv-2oaS@p3plzcpnl504458.prod.phx3.secureserver.net>
+Date: Thu, 25 Dec 2025 13:21:41 -0700
+
+VmlzaXRvcjogR29yZG9uIFMKCkVtYWlsIEFkZHJlc3M6IHBhdGhlcnNAYW9sLmNvbQoKUGhvbmUg
+TnVtYmVyOiA5MDQ0ODQ4MDg3CgpNZXNzYWdlOiBJIGhhdmUgYSAyMDE4IEJNVyAzMjBpIHdpdGgg
+bWlsZCB3aGVlbCBjdXJiIHJhc2guIERvIHlvdSBkbyB0aGlzIHR5cGUgb2Ygc2VydmljZT8gQWxz
+byBJIGhhdmUgYW4gT0VNIEJNVyBkcml2ZXIgc2lkZSBmb2cgbGFtcCB0aGF0IG5lZWRzIHRvIGJl
+IGluc3RhbGxlZC4gTWFueSB0aGFua3MuIAo=
+

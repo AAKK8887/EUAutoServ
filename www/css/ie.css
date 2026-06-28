@@ -1,0 +1,22 @@
+.index .block-4 .item a {
+	display: block; 
+	height: 150px;
+}
+.index-1 .block-4_element > a {
+	display: block; 
+	float: left; 
+	width: 100px;
+	height: 1px;
+}
+.index-1 .block-4_element .item {height: 169px;}
+.index-4 .grid_2 img {height: 100px; display: block;}
+.bd-ra { behavior:url(js/PIE.htc); position:relative;}
+.slider_wrapper .bd-ra {position: absolute;}
+#contact-form input {
+	width: 90%;
+}
+#contact-form textarea {width: 98%;}
+.steelar-block {
+	background-position: 50% 50% !important;
+	background-size: 100%;
+}

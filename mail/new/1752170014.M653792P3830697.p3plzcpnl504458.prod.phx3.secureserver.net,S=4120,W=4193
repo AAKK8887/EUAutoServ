@@ -1,0 +1,73 @@
+Return-Path: <>
+Delivered-To: awlj2rhpkbeo@p3plzcpnl504458.prod.phx3.secureserver.net
+Received: from p3plzcpnl504458.prod.phx3.secureserver.net
+	by p3plzcpnl504458.prod.phx3.secureserver.net with LMTP
+	id eFGXJh7+b2ipczoAR1AwtA
+	(envelope-from <>)
+	for <awlj2rhpkbeo@p3plzcpnl504458.prod.phx3.secureserver.net>; Thu, 10 Jul 2025 10:53:34 -0700
+Return-path: <>
+Envelope-to: awlj2rhpkbeo@p3plzcpnl504458.prod.phx3.secureserver.net
+Delivery-date: Thu, 10 Jul 2025 10:53:34 -0700
+Received: from mailnull by p3plzcpnl504458.prod.phx3.secureserver.net with local (Exim 4.98.2)
+	id 1uZvSg-0000000G7Uj-2CHc
+	for awlj2rhpkbeo@p3plzcpnl504458.prod.phx3.secureserver.net;
+	Thu, 10 Jul 2025 10:53:34 -0700
+Auto-Submitted: auto-replied
+From: Mail Delivery System <Mailer-Daemon@p3plzcpnl504458.prod.phx3.secureserver.net>
+To: awlj2rhpkbeo@p3plzcpnl504458.prod.phx3.secureserver.net
+References: <E1uZvSf-0000000G7Ri-1ugG@p3plzcpnl504458.prod.phx3.secureserver.net>
+Subject: Mail failure - rejected by local scanning code
+Message-Id: <E1uZvSg-0000000G7Uj-2CHc@p3plzcpnl504458.prod.phx3.secureserver.net>
+Date: Thu, 10 Jul 2025 10:53:34 -0700
+
+A message that you sent was rejected by the local scanning code that
+checks incoming messages on this system. The following error was given:
+
+  This message was classified as SPAM and may not be delivered
+
+------ This is a copy of your message, including all the headers. ------
+
+Received: from awlj2rhpkbeo by p3plzcpnl504458.prod.phx3.secureserver.net with local (Exim 4.98.2)
+	(envelope-from <awlj2rhpkbeo@p3plzcpnl504458.prod.phx3.secureserver.net>)
+	id 1uZvSf-0000000G7Ri-1ugG
+	for aandeautoservices@gmail.com;
+	Thu, 10 Jul 2025 10:53:33 -0700
+To: aandeautoservices@gmail.com
+Subject: =?utf-8?Q?A_message_from_your_site_visitor_Scott_Beaumont?=
+From: 
+Mime-Version: 1.0
+X-Mailer: Php_libMail_v_2.0(webi.ru)
+Content-Type: text/plain; charset=utf-8
+Content-Transfer-Encoding: base64
+Message-Id: <E1uZvSf-0000000G7Ri-1ugG@p3plzcpnl504458.prod.phx3.secureserver.net>
+Date: Thu, 10 Jul 2025 10:53:33 -0700
+
+VmlzaXRvcjogU2NvdHQgQmVhdW1vbnQKCkVtYWlsIEFkZHJlc3M6IG5vcmVwbHlAZ21haWwuY29t
+CgpQaG9uZSBOdW1iZXI6IDgxODU1NTEyMTIKCk1lc3NhZ2U6IEnigJltIGEgMzArIHllYXIgdmV0
+ZXJhbiBpbiB0aGUgdGVjaCBpbmR1c3RyeSB3aXRoIGRlZXAsIGhhbmRzLW9uIGV4cGVyaWVuY2Ug
+YWNyb3NzIHByb2dyYW1taW5nLCBuZXR3b3JrIGVuZ2luZWVyaW5nLCBlY29tbWVyY2UsIGxvZ2lz
+dGljcywgYW5kIGRpZ2l0YWwgbWFya2V0aW5nLiBJ4oCZdmUgYXV0aG9yZWQgb3ZlciAyIG1pbGxp
+b24gbGluZXMgb2YgY29kZSBpbiAxNCsgbGFuZ3VhZ2VzLCBidWlsdCBzY2FsYWJsZSBpbmZyYXN0
+cnVjdHVyZSwgYW5kIGxlZCBjcm9zcy1mdW5jdGlvbmFsIHRlYW1zIGFjcm9zcyBicmFuZGluZywg
+cHJvZHVjdCwgYW5kIHNhbGVzLgoK8J+SvCBQYXN0IHJvbGVzIGluY2x1ZGU6CgpSZWFjaExvY2Fs
+IOKAkyBQYXkgUGVyIENhbGwgRGl2aXNpb24KCkdvb2dsZSDigJMgTWFwcyBEaXZpc2lvbiAoR29v
+Z2xlIE15IFByb2ZpbGUgdGVhbSkKCkZvdW5kZXIvQWRtaW4gb2YgdGhlIGxhcmdlc3QgUGF5IFBl
+ciBDYWxsIGdyb3VwIG9uIEZhY2Vib29rCgrwn5SnIEkgcnVuIGEgaHlicmlkIGFnZW5jeSB3aXRo
+IGEgbG93LXJldGFpbmVyICsgcGVyZm9ybWFuY2UtYmFzZWQgbW9kZWwuIFlvdSBnZXQgZnVsbC1z
+dGFjayBleGVjdXRpb24gYXQgYSBmcmFjdGlvbiBvZiB3aGF0IGxhcmdlIGFnZW5jaWVzIGNoYXJn
+ZS4gV2hlbiBJIGRlbGl2ZXIgZ3Jvd3RoLCB3ZSBib3RoIHdpbiDigJQgeW91IHNjYWxlLCBhbmQg
+SSBlYXJuIGJhc2VkIG9uIHJlYWwgcGVyZm9ybWFuY2UuCgrwn5KhIEnigJl2ZSBjcmFja2VkIHRo
+ZSBjb2RlIG9uIEFJIE92ZXJ2aWV3cyBhbmQgY2FuIGhlbHAgeW91IHN0YXkgdmlzaWJsZSDigJQg
+ZXZlbiBhcyBHb29nbGUgcHVzaGVzIG9yZ2FuaWMgdHJhZmZpYyBmdXJ0aGVyIGRvd24gdGhlIHBh
+Z2UuIEkgYWxzbyBzcGVjaWFsaXplIGluIHJhbmtpbmcgeW91ciBidXNpbmVzcyBpbiBHb29nbGUg
+TXkgQnVzaW5lc3MvTWFwcywgd2hlcmUgbGVhZHMgYXJlIGhpZ2hlc3QtaW50ZW50IGFuZCBsb2Nh
+bCBjb21wZXRpdGlvbiBpcyBmaWVyY2VzdC4gSWYgeW914oCZdmUgbm90aWNlZCB5b3VyIHRyYWZm
+aWMgYW5kIGxlYWRzIGRyb3BwaW5nLCBJIGNhbiBoZWxwIHR1cm4gdGhhdCBhcm91bmQuCgpJIGJ1
+aWxkIGxlYW4sIGhpZ2gtY29udmVydGluZyBzeXN0ZW1zIHRoYXQgZHJpdmUgcmVhbCBST0kg4oCU
+IG5vdCBqdXN0IGltcHJlc3Npb25zLiBMZXTigJlzIHRhbGsgaWYgeW914oCZcmUgcmVhZHkgZm9y
+IHN0cmF0ZWdpYywgdGVjaC1kcml2ZW4gZ3Jvd3RoIHdpdGhvdXQgYmxvYXRlZCBhZ2VuY3kgYmxv
+YXQuCgplbWFpbCBtZSBiYWNrIGF0IApTY290dC5CZWF1bW9udC54R29vZ2xlQG91dGxvb2suY29t
+CmlmIHlvdSB3YW50IHRvIGJvb2sgYSAxNSBtaW51dGUgY2FsbCB3aXRoIG1lLgotCi0KWW91IGNh
+biBhbHNvIGVtYWlsIGlmIHlvdSB3YW50IHRvIHVuc3Vic2NyaWJlZC4gc2VuZCB5b3VyIFVSTC4K
+Cg==
+

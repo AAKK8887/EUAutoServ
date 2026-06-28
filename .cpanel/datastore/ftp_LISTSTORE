@@ -1,0 +1,1 @@
+{"data":[{"homedir":"/home/awlj2rhpkbeo","type":"main","user":"awlj2rhpkbeo"},{"user":"awlj2rhpkbeo_logs","type":"logaccess","homedir":"/etc/apache2/logs/domlogs/awlj2rhpkbeo"}],"error":0,"exit_code":0,"timeout":0,"action":"fetch","mode":"simple","statusmsg":"Ran adminbin Cpanel/ftp/LISTSTORE","status":1,"version":"2.4"}

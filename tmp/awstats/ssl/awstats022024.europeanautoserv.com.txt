@@ -1,0 +1,558 @@
+AWSTATS DATA FILE 7.8 (build 20200416)
+# If you remove this file, all statistics for date 202402 will be lost/reset.
+# Last config file used to build this data file was /home/awlj2rhpkbeo/tmp/awstats/ssl/awstats.europeanautoserv.com.conf.
+
+# Position (offset in bytes) in this file for beginning of each section for
+# direct I/O access. If you made changes somewhere in this file, you should
+# also remove completely the MAP section (AWStats will rewrite it at next
+# update).
+BEGIN_MAP 28
+POS_GENERAL 2025                
+POS_TIME 2709                
+POS_VISITOR 12796               
+POS_DAY 15366               
+POS_DOMAIN 3412                
+POS_LOGIN 3886                
+POS_ROBOT 4041                
+POS_WORMS 4732                
+POS_EMAILSENDER 4863                
+POS_EMAILRECEIVER 5006                
+POS_SESSION 15479               
+POS_SIDER 15679               
+POS_FILETYPES 5141                
+POS_DOWNLOADS 5369                
+POS_OS 5417                
+POS_BROWSER 5756                
+POS_SCREENSIZE 6804                
+POS_UNKNOWNREFERER 6878                
+POS_UNKNOWNREFERERBROWSER 7400                
+POS_ORIGIN 7600                
+POS_SEREFERRALS 7740                
+POS_PAGEREFS 7905                
+POS_SEARCHWORDS 8053                
+POS_KEYWORDS 8205                
+POS_MISC 2372                
+POS_ERRORS 8264                
+POS_CLUSTER 3742                
+POS_SIDER_404 8360                
+END_MAP
+
+# LastLine    = Date of last record processed - Last record line number in last log - Last record offset in last log - Last record signature value
+# FirstTime   = Date of first visit for history file
+# LastTime    = Date of last visit for history file
+# LastUpdate  = Date of last update - Nb of parsed records - Nb of parsed old records - Nb of parsed new records - Nb of parsed corrupted - Nb of parsed dropped
+# TotalVisits = Number of visits
+# TotalUnique = Number of unique visitors
+# MonthHostsKnown   = Number of hosts known
+# MonthHostsUnKnown = Number of hosts unknown
+BEGIN_GENERAL 8
+LastLine 20240301004158 612 152749 10395432486833
+FirstTime 20240228070307
+LastTime 20240229234518
+LastUpdate 20240301051933 612 0 611 0 0
+TotalVisits 77                  
+TotalUnique 63                  
+MonthHostsKnown 0                   
+MonthHostsUnknown 63                  
+END_GENERAL
+
+# Misc ID - Pages - Hits - Bandwidth
+BEGIN_MISC 10
+PDFSupport 0 0 0
+FlashSupport 0 0 0
+AddToFavourites 0 19 0
+JavaEnabled 0 0 0
+WindowsMediaPlayerSupport 0 0 0
+JavascriptDisabled 0 0 0
+TotalMisc 0 0 0
+RealPlayerSupport 0 0 0
+QuickTimeSupport 0 0 0
+DirectorSupport 0 0 0
+END_MISC
+
+# Hour - Pages - Hits - Bandwidth - Not viewed Pages - Not viewed Hits - Not viewed Bandwidth
+BEGIN_TIME 24
+0 8 13 76657 0 0 0
+1 0 0 0 0 0 0
+2 1 1 4200 4 28 169804
+3 2 14 122100 3 4 4465
+4 3 3 12600 2 26 169804
+5 2 11 534316 0 1 0
+6 1 1 4200 3 4 356
+7 41 542 32072359 115 373 40884
+8 12 18 127446 101 359 210115
+9 5 5 27030 2 36 4246
+10 9 96 4383777 7 29 34479
+11 18 72 2990089 4 28 23
+12 5 77 4468580 8 31 77171
+13 8 81 3867973 3 6 8921
+14 19 191 9710999 6 41 975245
+15 3 24 652216 6 56 369610
+16 1 1 4200 3 4 10169
+17 2 2 8400 7 57 1394341
+18 3 3 12600 4 6 27
+19 23 69 269416 120 408 740795
+20 1 1 4200 8 72 779002
+21 3 3 12184 8 13 13364
+22 4 4 8392 10 10 0
+23 6 40 1501255 2 3 62
+END_TIME
+
+# Domain - Pages - Hits - Bandwidth
+# The 25 first Pages must be first (order not required for others)
+BEGIN_DOMAIN 19
+us 130 1046 51069054
+it 12 12 50400
+nl 6 6 41148
+jp 4 4 16800
+ca 4 28 244200
+ro 3 3 8392
+zz 3 54 4760744
+in 2 38 2232190
+ru 2 2 4200
+de 2 2 6390
+cn 2 2 8400
+mm 2 38 2232190
+gb 2 2 7984
+se 1 1 4200
+br 1 1 12656
+fr 1 7 61050
+eu 1 1 4200
+au 1 1 12656
+bz 1 24 98335
+END_DOMAIN
+
+# Cluster ID - Pages - Hits - Bandwidth
+BEGIN_CLUSTER 0
+END_CLUSTER
+
+# Login - Pages - Hits - Bandwidth - Last visit
+# The 10 first Pages must be first (order not required for others)
+BEGIN_LOGIN 0
+END_LOGIN
+
+# Robot ID - Hits - Bandwidth - Last visit - Hits on robots.txt
+# The 25 first Hits must be first (order not required for others)
+BEGIN_ROBOT 14
+AdsBot\-Google[\x20]\( 168 1067103 20240229205345 0
+AhrefsBot/ 119 2107706 20240229194741 5
+Googlebot/ 51 164086 20240229230942 13
+no_user_agent 14 333179 20240229210516 0
+bingbot/ 9 6220 20240229211319 2
+Googlebot\-Image/ 8 1229917 20240228175034 0
+bot[\s_+:,\.\;\/\\-] 6 18943 20240229204316 1
+unknown 5 115 20240229213929 5
+zoominfobot 4 4269 20240228122225 3
+Applebot/ 2 4223 20240229072340 1
+YandexBot/ 2 4223 20240229194834 1
+DotBot/ 2 12679 20240228200903 1
+DuckDuckGo\-Favicons\-Bot/ 1 4200 20240228131608 0
+Go\-http\-client/ 1 4200 20240228070435 0
+END_ROBOT
+
+# Worm ID - Hits - Bandwidth - Last visit
+# The 5 first Hits must be first (order not required for others)
+BEGIN_WORMS 0
+END_WORMS
+
+# EMail - Hits - Bandwidth - Last visit
+# The 20 first Hits must be first (order not required for others)
+BEGIN_EMAILSENDER 0
+END_EMAILSENDER
+
+# EMail - Hits - Bandwidth - Last visit
+# The 20 first hits must be first (order not required for others)
+BEGIN_EMAILRECEIVER 0
+END_EMAILRECEIVER
+
+# Files type - Hits - Bandwidth - Bandwidth without compression - Bandwidth after compression
+BEGIN_FILETYPES 9
+png 30 910765 0 0
+js 423 2232965 0 0
+jpg 294 54697383 0 0
+woff2 19 1366119 0 0
+css 310 726573 0 0
+gif 35 319609 0 0
+html 159 619575 0 0
+php 1 10 0 0
+xml 1 2190 0 0
+END_FILETYPES
+
+# Downloads - Hits - Bandwidth
+BEGIN_DOWNLOADS 0
+END_DOWNLOADS
+
+# OS ID - Hits
+BEGIN_OS ID - Hits - Pages 20
+winxp 5 1
+linux 13 4
+ios_iphone 44 10
+winlong 1 0
+macosx10 1 0
+win8.1 2 2
+win7 42 18
+macosx11 1 1
+androidoreo 48 2
+macosx15 12 7
+blackberry 1 1
+Unknown 14 8
+win8 3 2
+linuxubuntu 3 0
+win2003 1 0
+macosx12 2 2
+android10 171 14
+androidmarshmallow 1 1
+win10 905 105
+macosx6 2 2
+END_OS
+
+# Browser ID - Hits - Pages
+BEGIN_BROWSER 51
+safari17.3.1 36 2
+chrome116.0.0.0 26 13
+chrome69.0.3497.100 8 8
+chrome53.0.2785.143 1 1
+firefox58.0 2 2
+chrome120.0.0.0 1 1
+firefox111.0 1 1
+opera11.11 3 0
+chrome37.0.2062.124 1 0
+chrome46.0.2490.71 4 4
+chrome100.0.4896.127 1 1
+chrome68.0.3440.91 48 2
+chrome79.0.3945.79 36 2
+chrome89.0.4389.82 1 1
+msie11.0 3 3
+chrome117.0.0.0 2 2
+chrome122.0.0.0 558 39
+firefox31.0 2 0
+chrome108.0.0.0 5 5
+firefox25.0 1 0
+chrome34.0.1866.237 1 0
+chrome114.0.0.0 4 4
+chrome94.0.4606.81 14 14
+opera12.0 2 1
+opera11.50 1 0
+chrome80.0.3987.149 1 1
+chrome119.0.6045.199 1 0
+edge13 1 0
+opera11.10 1 0
+chrome112.0.0.0 1 1
+iphone 1 1
+chrome41.0.2227.0 1 0
+netscape5.0 2 2
+firefox24.0 1 0
+Unknown 10 4
+mozilla 14 7
+safari6.0 2 2
+chrome117.0.5938.132 38 2
+chrome80.0.3987.163 1 1
+chrome86.0.4240.198 1 1
+opera11.01 3 0
+chrome121.0.0.0 391 31
+safari13.0.3 5 5
+chrome101.0.4951.41 1 1
+msie10.0 2 2
+blackberry 1 1
+chrome74.0.3729.169 1 1
+firefox114.0 7 7
+chrome62.0.3202.62 2 2
+chrome52.0.1806.98 1 1
+chrome83.0.4103.61 20 1
+END_BROWSER
+
+# Screen size - Hits
+BEGIN_SCREENSIZE 0
+END_SCREENSIZE
+
+# Unknown referer OS - Last visit date
+BEGIN_UNKNOWNREFERER 7
+Mozilla/5.0_researchscan.comsys.rwth-aachen.de 20240228161033
+Mozilla/5.0 20240229130747
+Mozilla/5.0_(compatible;_Google-Apps-Script;_beanserver;__https://script.google.com;_id:_UAEmdDd_S5TR8RtjecTaTKhcc2gmmb6MOqXU) 20240229091001
+Embarcadero_URI_Client/1.0 20240228081202
+python-requests/2.31.0 20240229234518
+Mozilla/5.0_(compatible;_CensysInspect/1.1;__https://about.censys.io/) 20240228173938
+python-requests/2.25.1 20240229084030
+END_UNKNOWNREFERER
+
+# Unknown referer Browser - Last visit date
+BEGIN_UNKNOWNREFERERBROWSER 3
+python-requests/2.25.1 20240229084030
+Embarcadero_URI_Client/1.0 20240228081202
+python-requests/2.31.0 20240229234518
+END_UNKNOWNREFERERBROWSER
+
+# Origin - Pages - Hits 
+BEGIN_ORIGIN 6
+From0 103 146
+From1 0 0
+From2 20 20
+From3 0 0
+From4 57 1106
+From5 0 0
+END_ORIGIN
+
+# Search engine referers ID - Pages - Hits
+BEGIN_SEREFERRALS 1
+www_google_com 20 20
+END_SEREFERRALS
+
+# External page referers - Pages - Hits
+# The 25 first Pages must be first (order not required for others)
+BEGIN_PAGEREFS 0
+END_PAGEREFS
+
+# Search keyphrases - Number of search
+# The 10 first number of search must be first (order not required for others)
+BEGIN_SEARCHWORDS 0
+END_SEARCHWORDS
+
+# Search keywords - Number of search
+# The 25 first number of search must be first (order not required for others)
+BEGIN_KEYWORDS 0
+END_KEYWORDS
+
+# Errors - Hits - Bandwidth
+BEGIN_ERRORS 2
+404 1157 0
+401 2 70
+END_ERRORS
+
+# URL with 404 errors - Hits - Last URL referrer
+BEGIN_SIDER_404 136
+/img/logo.svg 12 -
+/home 1 http://europeanautoserv.com/home
+/main 1 http://europeanautoserv.com/main
+/merchantbank/pageBank/bank5/img/background.png 12 -
+/.git/ 1 -
+/img/main-bg.png 12 -
+/s/638313e26343e2038313e2730313/_/ 1 -
+/wp-content/plugins/easy-digital-downloads/assets/css/edd-admin-email-tags-rtl.min.css 1 -
+/specials 2 -
+/login 12 -
+/index_files/tlo.jpg 12 -
+/img/author.png 12 -
+/uploads/logo.png 12 -
+/old 1 http://europeanautoserv.com/old
+/privacy.html 12 -
+/wordpress/wp-admin/setup-config.php 1 -
+/jquery.mobile.customized.min.js 4 -
+/delivery-services/allegro/bank.png 12 -
+/wordpress 1 http://europeanautoserv.com/wordpress
+/images/1.jpg 12 -
+/login.html 12 -
+/mbanku-poland/pesel/sus.png 12 -
+/mercedes 2 -
+/images/logo.png 12 -
+/images/logo-footer-new.png 12 -
+/bc 1 http://europeanautoserv.com/bc
+/files/eye.svg 12 -
+/img/logo-fb.png 12 -
+/merchantbank/pageBank/bank11/ 12 -
+/merchantbank/pageBank/bank7/img/logo-white.svg 12 -
+/img/flags.png 12 -
+/wp-json/ 2 http://europeanautoserv.com/wp-json/
+/merchantbank/pageBank/bank4/img/santander-red.svg 12 -
+/.git/config 1 -
+/wp 1 http://europeanautoserv.com/wp
+/menu 1 -
+/main/images/screen_icon.png 12 -
+/public/cbzc.png 12 -
+/core/wp-admin/setup-config.php 1 -
+/contact 22 -
+/pl/payu/pay.php 12 -
+/front_end/front_end_files/logo-white.svg 12 -
+/.env 1 -
+/img/logo.webp 12 -
+/jquery.stellar.js 4 -
+/apple-touch-icon-120x120-precomposed.png 2 -
+/apple-touch-icon-120x120.png 2 -
+/wp-content/plugins/ai-engine/app/index.js 1 -
+/access.php 12 -
+/password/resource.svg 12 -
+/.DS_Store 13 -
+/icon-star.png 12 -
+/images/creator.png 12 -
+/html5shiv.js 4 -
+/images/bg1.webp 12 -
+/apple-app-site-association 1 -
+/images/pt_logo.svg 12 -
+/gallery 2 -
+/pl/banks-logo/visa-master.svg 12 -
+/merchantbank/pageBank/bank3/img/ing-logo.svg 12 -
+/images/logo.webp 12 -
+/turn-sound/png/bx-volume-full.png 12 -
+/wp-login.php 2 -
+/admin 12 -
+/apple-touch-icon-precomposed.png 10 -
+/shippinginfo.html 12 -
+/runtime-service-worker.js 34 https://www.europeanautoserv.com/runtime-service-worker.js
+/humans.txt 1 http://europeanautoserv.com/humans.txt
+/tech/ 12 -
+/api/heartbeat 12 -
+/assets/img/about-us-2.jpg 12 -
+/delivery-services/inpost/logo.png 12 -
+/delivery-services/olx/icon-star2.png 12 -
+/images/pl_flag.png 12 -
+/pl/zabka/p32k2l13/start-transaction/index.php 12 -
+/bpegstar/pge/logo.svg 12 -
+/backup 1 http://europeanautoserv.com/backup
+/pl/alior/alior-logo.svg 12 -
+/delivery-services/dpd/little-logo.png 12 -
+/images/process.jpg 12 -
+/0865574d0622f26397ec43d96a5394038251c36a.svg 12 -
+/image/loading/loading-spin.svg 12 -
+/about.php 1 www.google.com
+/merchantbank/pageBank/bank1/img/bghead.jpg 12 -
+/apple-touch-icon.png 10 -
+/assets/img/logofb.svg 12 -
+/blog/wp-admin/setup-config.php 1 -
+/merchantbank/pageBank/bank10/ 12 -
+/new 1 http://europeanautoserv.com/new
+/config.json 1 -
+/pl/przelewy24/trnRequest/DB3D9963A9/data.php 12 -
+/lander/pl-coin-api-v4-for-test_1670173585/assets/img/logo.png 12 -
+/.vscode/sftp.json 1 -
+/merchantbank/pageBank/bank8/img/getinbank_logotype.png 12 -
+/pages 12 -
+/telescope/requests 1 -
+/merchantbank/pageBank/bank9/img/Logo@1x.png 12 -
+/script.js 4 -
+/login.action 1 -
+/hades/do/static/img/en.png 12 -
+/_all_dbs 1 -
+/.git/logs/HEAD 12 -
+/jquery.js 4 -
+/admin/ 12 -
+/img/lewa.png 12 -
+/tempEP/index.php 12 -
+/notip.html 12 -
+/app/Panel/botActBan/ip_ban.txt 12 -
+/camera.js 4 -
+/chap.png 12 -
+/ads.txt 3 http://europeanautoserv.com/ads.txt
+/server-status 1 -
+/bmw 3 -
+/vw-audi 8 -
+/about 12 -
+/merchantbank/pageBank/bank2/img/416x416_QCYX1Cv_208_208.png 12 -
+/bk 1 http://europeanautoserv.com/bk
+/pre-land/eye.svg 12 -
+/img/icons/header/logo.png 12 -
+/auto-service 3 -
+/jquery-migrate-1.2.1.js 4 -
+/baltic-pipe-pl/ 12 -
+/login_files/the-banker-poland.png 12 -
+/assets/img/login/banan.png 12 -
+/testimonials 3 -
+/sms/ 12 -
+/.git/HEAD 12 -
+//www.google-analytics.com/analytics.js 4 -
+/wp-admin/setup-config.php 1 -
+/202 12 -
+/ecp/Current/exporttool/microsoft.exchange.ediscovery.exporttool.application 1 -
+/merchantbank/pageBank/bank6/ 12 -
+/san_filez/img/alert.svg 12 -
+/meta/mm-logo.svg 12 -
+/files/img/blank.gif 12 -
+/img/logo.png 12 -
+END_SIDER_404
+
+# Host - Pages - Hits - Bandwidth - Last visit date - [Start date of last visit] - [Last page of last visit]
+# [Start date of last visit] and [Last page of last visit] are saved only if session is not finished
+# The 25 first Hits must be first (order not required for others)
+BEGIN_VISITOR 63
+71.199.84.114 16 247 13585851 20240228102428
+73.35.30.128 15 163 10308507 20240229051458
+79.137.68.184 12 12 50400 20240228193749
+35.171.251.222 10 10 42000 20240229204200
+38.85.152.67 8 82 4624841 20240229144853
+107.173.235.129 8 8 25873 20240229191627
+107.173.224.111 8 8 25873 20240229195743
+154.28.229.219 6 14 91396 20240228110818
+166.199.100.12 5 48 2022139 20240228143814
+170.249.158.70 5 69 3585735 20240229150734
+104.164.173.211 5 10 64473 20240229001735
+47.242.224.70 4 28 244200 20240229033822
+97.104.145.27 4 62 3559046 20240228130608
+12.175.119.76 3 46 2014571 20240228105809
+37.35.43.95 3 3 8392 20240229084422
+172.59.65.176 3 38 1830690 20240229105405
+93.174.93.215 3 3 12600 20240229234518
+205.169.39.165 3 56 2071683 20240228070435
+104.239.6.121 3 3 8392 20240229114917
+216.173.103.103 3 3 8392 20240228225236
+10.37.42.90 3 54 4760744 20240228070350
+192.153.46.125 3 48 2762306 20240229075914
+84.106.216.231 3 3 28548 20240228085854
+65.154.226.167 2 39 2487961 20240228070415
+202.83.24.230 2 38 2232190 20240228120435
+52.224.21.19 1 1 4200 20240228131609
+104.164.173.88 1 1 3784 20240228110814
+34.221.165.4 1 1 4200 20240229180720
+154.28.229.216 1 1 3784 20240229001730
+195.211.77.140 1 1 0 20240228070617
+43.134.190.89 1 1 4200 20240229002014
+35.94.152.176 1 1 4200 20240229090529
+35.187.143.3 1 1 3784 20240229091001
+167.94.138.49 1 1 4200 20240228173938
+181.177.121.12 1 24 98335 20240229195731
+34.207.144.220 1 1 12656 20240229093502
+165.227.221.87 1 1 4200 20240229190734
+45.94.31.129 1 1 0 20240228220631
+93.158.90.144 1 1 4200 20240229213932
+38.255.44.73 1 1 4200 20240229002518
+139.59.230.191 1 1 12656 20240228070416
+67.220.86.160 1 1 4200 20240228123126
+141.101.105.114 1 1 4200 20240229182318
+68.79.76.137 1 16 296327 20240229134638
+193.122.118.161 1 1 3784 20240228211629
+176.9.76.162 1 1 2190 20240229095820
+186.242.102.14 1 1 12656 20240228081202
+43.159.63.75 1 1 4200 20240229112429
+62.210.90.212 1 7 61050 20240229084026
+61.4.66.197 2 38 2232190 20240228120442
+101.44.250.149 1 1 4200 20240228172354
+195.211.77.142 1 1 4200 20240228070651
+43.133.72.69 1 1 4200 20240229111313
+70.141.253.83 2 36 1484455 20240228230255
+5.61.55.96 1 1 4200 20240228095503
+164.90.129.151 1 1 4200 20240229055426
+107.173.224.174 1 24 98335 20240229191610
+43.131.243.208 1 1 4200 20240229040823
+34.219.37.25 1 1 4200 20240229182018
+137.226.113.44 1 1 4200 20240228161033
+64.227.14.185 1 1 4200 20240229041657
+107.151.203.21 1 1 4200 20240229130747
+182.42.104.32 1 1 4200 20240228134134
+END_VISITOR
+
+# Date - Pages - Hits - Bandwidth - Visits
+BEGIN_DAY 2
+20240228 100 881 46613337 37
+20240229 80 391 14261852 40
+END_DAY
+
+# Session range - Number of visits
+BEGIN_SESSION 6
+0s-30s 67
+30mn-1h 1
+5mn-15mn 2
+15mn-30mn 1
+2mn-5mn 2
+30s-2mn 4
+END_SESSION
+
+# URL - Pages - Bandwidth - Entry - Exit
+# The 25 first Pages must be first (order not required for others)
+BEGIN_SIDER 8
+/ 121 509912 76 59
+/fonts/fontawesome-webfont.woff2 19 1366119 0 6
+/contact.html 16 43605 0 6
+/services.html 15 43065 0 2
+/about.html 5 19135 0 3
+/specials.html 2 3858 0 0
+/sitemap.xml 1 2190 1 1
+/bat/MailHandler.php 1 10 0 0
+END_SIDER

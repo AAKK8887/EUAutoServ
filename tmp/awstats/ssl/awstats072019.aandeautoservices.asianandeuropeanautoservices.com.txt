@@ -1,0 +1,523 @@
+AWSTATS DATA FILE 7.7 (build 20180105)
+# If you remove this file, all statistics for date 201907 will be lost/reset.
+# Last config file used to build this data file was /home/awlj2rhpkbeo/tmp/awstats/ssl/awstats.aandeautoservices.asianandeuropeanautoservices.com.conf.
+
+# Position (offset in bytes) in this file for beginning of each section for
+# direct I/O access. If you made changes somewhere in this file, you should
+# also remove completely the MAP section (AWStats will rewrite it at next
+# update).
+BEGIN_MAP 28
+POS_GENERAL 2055                
+POS_TIME 2737                
+POS_VISITOR 9580                
+POS_DAY 14257               
+POS_DOMAIN 3546                
+POS_LOGIN 4065                
+POS_ROBOT 4220                
+POS_WORMS 5132                
+POS_EMAILSENDER 5263                
+POS_EMAILRECEIVER 5406                
+POS_SESSION 15005               
+POS_SIDER 15173               
+POS_FILETYPES 5541                
+POS_DOWNLOADS 5793                
+POS_OS 5873                
+POS_BROWSER 6163                
+POS_SCREENSIZE 7296                
+POS_UNKNOWNREFERER 7370                
+POS_UNKNOWNREFERERBROWSER 7988                
+POS_ORIGIN 8070                
+POS_SEREFERRALS 8208                
+POS_PAGEREFS 8352                
+POS_SEARCHWORDS 8529                
+POS_KEYWORDS 8681                
+POS_MISC 2401                
+POS_ERRORS 8740                
+POS_CLUSTER 3921                
+POS_SIDER_404 8836                
+END_MAP
+
+# LastLine    = Date of last record processed - Last record line number in last log - Last record offset in last log - Last record signature value
+# FirstTime   = Date of first visit for history file
+# LastTime    = Date of last visit for history file
+# LastUpdate  = Date of last update - Nb of parsed records - Nb of parsed old records - Nb of parsed new records - Nb of parsed corrupted - Nb of parsed dropped
+# TotalVisits = Number of visits
+# TotalUnique = Number of unique visitors
+# MonthHostsKnown   = Number of hosts known
+# MonthHostsUnKnown = Number of hosts unknown
+BEGIN_GENERAL 8
+LastLine 20190801002954 118 23648 10656206723149
+FirstTime 20190701000518
+LastTime 20190731190458
+LastUpdate 20190801051900 118 0 117 0 0
+TotalVisits 150                 
+TotalUnique 117                 
+MonthHostsKnown 0                   
+MonthHostsUnknown 119                 
+END_GENERAL
+
+# Misc ID - Pages - Hits - Bandwidth
+BEGIN_MISC 10
+JavaEnabled 0 0 0
+DirectorSupport 0 0 0
+JavascriptDisabled 0 0 0
+AddToFavourites 0 7 0
+PDFSupport 0 0 0
+TotalMisc 0 0 0
+FlashSupport 0 0 0
+QuickTimeSupport 0 0 0
+WindowsMediaPlayerSupport 0 0 0
+RealPlayerSupport 0 0 0
+END_MISC
+
+# Hour - Pages - Hits - Bandwidth - Not viewed Pages - Not viewed Hits - Not viewed Bandwidth
+BEGIN_TIME 24
+0 14 14 91948 19 33 125229
+1 8 8 37294 34 66 344823
+2 5 5 42905 14 55 578448
+3 11 13 580552 42 131 1723466
+4 0 0 0 31 57 2500733
+5 2 2 15144 49 90 941852
+6 13 195 7199744 35 50 1402291
+7 3 3 19379 53 86 1450034
+8 15 15 117806 73 137 1733475
+9 8 24 423431 36 87 1405264
+10 11 11 87518 26 179 3391613
+11 8 8 55610 32 55 1256917
+12 22 61 656868 82 102 1426809
+13 5 21 402267 56 124 1970974
+14 5 5 46321 58 93 1526195
+15 2 37 1589931 28 78 1527944
+16 15 24 1343780 36 98 526737
+17 7 52 2382729 39 141 1990566
+18 16 84 5466302 42 87 1376200
+19 32 136 1410697 41 92 458831
+20 17 17 98691 37 74 1440355
+21 21 75 2284446 27 41 217319
+22 6 6 25410 47 102 1476566
+23 8 24 433726 37 79 369866
+END_TIME
+
+# Domain - Pages - Hits - Bandwidth
+# The 25 first Pages must be first (order not required for others)
+BEGIN_DOMAIN 22
+us 122 584 19262484
+de 28 108 2006358
+ru 21 21 160720
+ca 13 48 1623476
+eu 10 10 69046
+gb 8 8 70666
+cz 7 7 68139
+kr 6 15 1271045
+pt 6 6 45432
+lt 6 6 55522
+pl 4 4 30288
+lv 3 3 19379
+ro 3 3 17749
+fr 3 3 12705
+ch 2 2 15144
+cl 2 2 5210
+nl 2 2 15144
+dk 2 2 15144
+cn 2 2 25234
+no 2 2 15144
+sc 1 1 4235
+jp 1 1 4235
+END_DOMAIN
+
+# Cluster ID - Pages - Hits - Bandwidth
+BEGIN_CLUSTER 0
+END_CLUSTER
+
+# Login - Pages - Hits - Bandwidth - Last visit
+# The 10 first Pages must be first (order not required for others)
+BEGIN_LOGIN 0
+END_LOGIN
+
+# Robot ID - Hits - Bandwidth - Last visit - Hits on robots.txt
+# The 25 first Hits must be first (order not required for others)
+BEGIN_ROBOT 20
+bot[\s_+:,\.\;\/\\-] 959 3747470 20190731231113 268
+bingpreview 239 9282747 20190731150709 0
+Googlebot/ 228 816916 20190731200526 41
+bingbot/ 199 5752897 20190731232902 65
+Baiduspider/ 180 10616060 20190731233028 0
+spider 62 319348 20190717192522 2
+YandexBot/ 54 77058 20190730164952 36
+AhrefsBot/ 33 32190 20190731090408 24
+MJ12bot/ 28 140600 20190727192500 10
+Applebot/ 25 46939 20190727215224 10
+SemrushBot/ 25 41083 20190728012614 11
+crawl 21 166428 20190729091255 3
+MegaIndex\.ru/ 14 37912 20190728165814 2
+facebookexternalhit/ 4 16940 20190703135230 0
+unknown 3 69 20190718174528 3
+Wget/ 2 25234 20190720045625 0
+no_user_agent 1 12617 20190718140209 0
+archive\.org_bot 1 23 20190707004346 1
+(firefox/)([0-9]\.|[0-1][0]\.) 1 12617 20190707191905 0
+java 1 0 20190710060702 0
+END_ROBOT
+
+# Worm ID - Hits - Bandwidth - Last visit
+# The 5 first Hits must be first (order not required for others)
+BEGIN_WORMS 0
+END_WORMS
+
+# EMail - Hits - Bandwidth - Last visit
+# The 20 first Hits must be first (order not required for others)
+BEGIN_EMAILSENDER 0
+END_EMAILSENDER
+
+# EMail - Hits - Bandwidth - Last visit
+# The 20 first hits must be first (order not required for others)
+BEGIN_EMAILRECEIVER 0
+END_EMAILRECEIVER
+
+# Files type - Hits - Bandwidth - Bandwidth without compression - Bandwidth after compression
+BEGIN_FILETYPES 10
+pdf 1 1123768 0 0
+woff 6 541878 0 0
+Unknown 1 107 0 0
+png 17 244347 0 0
+js 290 1538252 0 0
+css 136 425675 0 0
+jpg 133 19155025 0 0
+html 244 1495179 0 0
+gif 9 72589 0 0
+woff2 3 215679 0 0
+END_FILETYPES
+
+# Downloads - Hits - Bandwidth
+BEGIN_DOWNLOADS 1
+/images/forms.pdf 12 0 13457736
+END_DOWNLOADS
+
+# OS ID - Hits
+BEGIN_OS ID - Hits - Pages 18
+linux 241 17
+winlong 12 12
+win10 393 108
+macosx12 1 1
+win8.1 13 13
+macosx10 1 1
+ios_ipad 49 4
+win7 64 41
+linuxandroid 15 6
+Unknown 15 15
+macosx11 2 2
+win98 1 1
+macosx8 4 4
+webtv 1 1
+macosx 1 1
+win8 19 19
+winxp 7 7
+winnt 1 1
+END_OS
+
+# Browser ID - Hits - Pages
+BEGIN_BROWSER 54
+opera53.0.2907.99 5 5
+chrome60.0.3112.50 92 6
+opera54.0.2952.54 9 9
+chrome74.0.3729.169 17 17
+opera54.0.2952.71 5 5
+chrome67.0.3396.87 1 1
+webtv 1 1
+chrome26.0.1410.65 4 4
+msie9.0 1 1
+safari6.0 1 1
+msie7.0 10 10
+msie5.5 1 1
+chrome34.0.1847.137 2 2
+chrome73.0.3683.75 20 1
+chrome49.0.2623.112 6 6
+mozilla 15 15
+chrome60.0.3112.113 1 1
+firefox47.0 2 2
+opera53.0.2907.106 2 2
+chrome68.0.3440.84 2 2
+edge17 53 3
+firefox60.0 4 0
+firefox50.0 85 5
+chrome66.0.3359.181 32 32
+firefox65.0 1 1
+chrome41.0.2228.0 1 1
+chrome34.0.1847.116 2 2
+safari12.1.1 48 3
+chrome44.0.2403.89 1 1
+chrome75.0.3770.142 72 4
+firefox27.0 5 5
+opera54.0.2952.64 9 9
+chrome5.0.375.99 1 1
+chrome40.0.2214.85 5 5
+chrome67.0.3396.99 6 6
+firefox64.0 3 3
+firefox54.0 1 1
+chrome75.0.3770.100 1 1
+chrome67.0.3396.79 8 8
+opera55.0.2994.44 5 5
+chrome22.0.1207.1 2 2
+chrome72.0.3626.121 1 1
+chrome74.0.3729.157 37 2
+chrome70.0.3538.102 104 6
+firefox26.0 2 2
+chrome34.0.1847.114 15 6
+firefox63.0 72 3
+edge16 2 2
+msie11.0 7 7
+firefox53.0 17 17
+chrome68.0.3440.106 11 11
+opera53.0.2907.68 3 3
+chrome72.0.3626.109 2 2
+safari 25 2
+END_BROWSER
+
+# Screen size - Hits
+BEGIN_SCREENSIZE 0
+END_SCREENSIZE
+
+# Unknown referer OS - Last visit date
+BEGIN_UNKNOWNREFERER 5
+Mozilla/5.0_zgrab/0.x_(compatible;_Researchscan/t12ca;__http://researchscan.comsys.rwth-aachen.de) 20190727131653
+Mozilla/5.0_(compatible;_NetcraftSurveyAgent/1.0;__info@netcraft.com) 20190704081907
+Mozilla/5.0_(compatible;_Let's_Encrypt_validation_server;__https://www.letsencrypt.org) 20190720004508
+Mozilla/5.0_zgrab/0.x_(compatible;_Researchscan/t12sns;__http://researchscan.comsys.rwth-aachen.de) 20190727113919
+Mozilla/5.0_zgrab/0.x_(compatible;_Researchscan/t13rl;__http://researchscan.comsys.rwth-aachen.de) 20190727142116
+END_UNKNOWNREFERER
+
+# Unknown referer Browser - Last visit date
+BEGIN_UNKNOWNREFERERBROWSER 0
+END_UNKNOWNREFERERBROWSER
+
+# Origin - Pages - Hits 
+BEGIN_ORIGIN 6
+From0 136 225
+From1 1 1
+From2 0 0
+From3 1 1
+From4 116 613
+From5 0 0
+END_ORIGIN
+
+# Search engine referers ID - Pages - Hits
+BEGIN_SEREFERRALS 0
+END_SEREFERRALS
+
+# External page referers - Pages - Hits
+# The 25 first Pages must be first (order not required for others)
+BEGIN_PAGEREFS 1
+https://www.facebook.com 1 1
+END_PAGEREFS
+
+# Search keyphrases - Number of search
+# The 10 first number of search must be first (order not required for others)
+BEGIN_SEARCHWORDS 0
+END_SEARCHWORDS
+
+# Search keywords - Number of search
+# The 25 first number of search must be first (order not required for others)
+BEGIN_KEYWORDS 0
+END_KEYWORDS
+
+# Errors - Hits - Bandwidth
+BEGIN_ERRORS 2
+404 34 0
+421 6 1932
+END_ERRORS
+
+# URL with 404 errors - Hits - Last URL referrer
+BEGIN_SIDER_404 12
+/contact.html/ 2 -
+/wp/wp-login.php 1 http://AANDEAUTOSERVICES.COM/wp/wp-login.php
+/services.html/ 2 -
+/wp-login.php 4 http://aandeautoservices.com/wp-login.php
+/user/wp-login.php 1 http://AANDEAUTOSERVICES.COM/user/wp-login.php
+/about.html/ 2 -
+/tel:9043427965 3 https://www.aandeautoservices.com/services.html
+/.env 1 -
+/sftp-config.json 1 https://aandeautoservices.com/sftp-config.json
+/a 13 -
+/specials.html/ 2 -
+/index.html/ 2 -
+END_SIDER_404
+
+# Host - Pages - Hits - Bandwidth - Last visit date - [Start date of last visit] - [Last page of last visit]
+# [Start date of last visit] and [Last page of last visit] are saved only if session is not finished
+# The 25 first Hits must be first (order not required for others)
+BEGIN_VISITOR 119
+144.217.171.229 10 192 7180365 20190710060702
+18.205.169.82 10 10 14698 20190712123116
+84.39.112.90 8 8 60576 20190731083309
+185.234.219.246 7 7 53004 20190728171840
+211.56.145.140 6 15 1271045 20190731163758
+3.15.18.91 6 92 380122 20190714195645
+137.226.113.27 5 5 21175 20190727131653
+138.246.253.5 5 5 0 20190731085727
+137.226.113.28 5 5 21175 20190727142116
+137.226.113.34 5 85 1909950 20190727095532
+185.93.3.114 4 4 40378 20190713100755
+100.26.33.90 4 4 36935 20190726213030
+174.228.14.155 4 72 5416880 20190721185924
+87.101.94.200 4 4 30288 20190709204253
+34.235.133.100 3 3 28122 20190713215336
+185.93.3.112 3 3 27761 20190731034135
+18.130.43.200 3 3 12705 20190720004641
+104.41.225.47 3 3 9754 20190708215342
+52.3.224.95 3 3 28122 20190713190952
+185.93.180.229 3 3 27761 20190705090345
+184.75.211.155 3 3 9445 20190715013820
+45.81.0.105 3 3 27761 20190719194244
+65.154.226.126 3 57 2162407 20190726212047
+85.206.165.4 3 3 27761 20190705122919
+54.88.106.95 3 3 28122 20190714230849
+31.7.57.245 2 2 15144 20190724100459
+34.221.96.154 1 1 4235 20190702195027
+13.53.93.120 0 2 502968 
+185.103.110.205 2 2 15144 20190714121625
+52.175.210.135 1 1 4235 20190710194958
+20.36.26.25 2 2 8470 20190717205718
+20.36.21.170 1 1 4235 20190709195651
+79.139.231.7 1 1 12617 20190725005808
+174.77.152.74 1 1 4235 20190720004805
+40.65.120.17 1 1 4235 20190726195404
+216.163.188.191 2 2 25234 20190729161740
+104.254.95.148 2 2 5210 20190729193432
+185.96.162.144 1 1 2605 20190722184043
+13.77.155.51 1 1 4235 20190706185751
+52.151.12.51 1 1 4235 20190729191423
+178.62.82.141 2 2 8470 20190707225539
+188.165.192.220 1 1 4235 20190725164307
+137.226.113.26 2 2 8470 20190727113919
+52.151.29.213 1 1 4235 20190719222224
+34.218.41.84 0 2 502968 
+195.181.166.136 2 2 15144 20190709113105
+13.77.163.171 1 1 4235 20190705190415
+157.55.169.185 1 1 12617 20190728182909
+13.66.156.72 1 1 4235 20190712190444
+60.191.38.77 2 2 25234 20190730112912
+46.166.143.107 2 2 15144 20190709204416
+194.59.250.194 2 2 5210 20190719092410
+178.162.199.5 1 1 12617 20190703190637
+185.217.0.138 1 1 4235 20190712015723
+185.38.148.144 1 1 12617 20190710140202
+134.209.37.246 1 1 12617 20190703103943
+52.151.25.13 1 1 4235 20190730223547
+52.183.127.182 1 1 4235 20190713202043
+209.97.156.135 1 1 12617 20190705030545
+40.78.103.80 1 1 4235 20190708192410
+113.35.251.98 1 1 4235 20190724231954
+23.20.181.157 2 25 193661 20190712123113
+167.71.180.40 1 1 12617 20190704081907
+104.254.92.242 2 2 5210 20190721182959
+104.42.109.153 1 1 4235 20190711201310
+191.101.199.47 1 1 2605 20190731030340
+196.196.39.58 1 1 4235 20190728032347
+185.189.113.39 2 2 15144 20190701081313
+89.36.224.10 2 2 15144 20190706211318
+52.183.10.169 1 1 4235 20190723200859
+52.191.171.110 2 2 8470 20190718185745
+185.212.171.150 2 2 15144 20190709082132
+52.175.200.213 1 1 4235 20190724211459
+96.44.189.114 1 1 4235 20190719092403
+52.32.223.140 1 1 12617 20190727142925
+13.77.137.106 1 1 4235 20190704191728
+54.203.111.193 1 1 4235 20190718174527
+94.46.13.216 2 2 15144 20190703071100
+185.189.115.26 2 2 15144 20190716234604
+82.102.18.43 2 2 15144 20190715022439
+70.82.174.124 1 1 4235 20190717222807
+34.211.49.223 1 1 4235 20190712084859
+185.17.149.162 2 2 15144 20190714062211
+23.27.144.239 1 1 4235 20190720012022
+45.81.0.80 3 3 27761 20190728102227
+162.212.136.39 3 48 2359115 20190703173152
+35.187.132.184 1 1 4235 20190726200525
+20.36.21.146 1 1 4235 20190702185550
+34.211.51.144 1 1 4235 20190702111657
+82.102.18.145 2 2 15144 20190712204535
+198.27.110.161 2 37 1589931 20190710153031
+185.17.149.136 2 2 15144 20190712115310
+104.238.149.63 1 1 12617 20190722194402
+34.216.28.161 1 1 4235 20190726060002
+178.162.209.79 3 3 27761 20190716002331
+54.187.50.213 1 1 4235 20190712001149
+66.133.109.36 1 1 107 20190720004508
+85.206.165.9 3 3 27761 20190716081108
+20.36.21.166 3 3 12705 20190725194909
+23.27.144.202 1 1 4235 20190720012112
+188.92.72.129 1 1 4235 20190724202147
+155.94.221.163 1 1 2605 20190722184041
+104.245.145.22 3 3 9445 20190714185213
+176.31.101.204 2 2 8470 20190710230831
+134.90.149.146 2 2 15144 20190701100159
+52.183.44.155 1 1 4235 20190716211400
+40.125.69.141 1 1 4235 20190703202727
+191.101.199.10 1 1 2605 20190731030341
+40.78.103.67 1 1 4235 20190727205345
+85.254.72.27 2 2 15144 20190701000519
+52.191.135.172 1 1 4235 20190728210210
+40.118.241.132 1 1 4235 20190731190458
+185.102.219.172 3 3 27761 20190722165636
+52.151.10.163 1 1 4235 20190707190854
+54.162.181.241 3 3 28122 20190713160648
+69.30.221.10 1 1 12617 20190711141328
+185.234.219.17 2 2 15144 20190711213317
+185.183.107.86 2 2 15144 20190716011210
+38.77.56.121 2 2 8470 20190723075214
+END_VISITOR
+
+# Date - Pages - Hits - Bandwidth - Visits
+BEGIN_DAY 31
+20190701 7 7 49667 4
+20190702 5 5 27849 4
+20190703 12 57 2431489 7
+20190704 3 19 398842 3
+20190705 10 10 87518 5
+20190706 8 8 47228 6
+20190707 3 3 12705 2
+20190708 5 7 521192 3
+20190709 9 9 64811 5
+20190710 18 251 9180945 8
+20190711 4 4 31996 3
+20190712 20 43 255587 8
+20190713 14 14 113923 8
+20190714 18 120 834202 7
+20190715 6 6 28824 3
+20190716 11 11 90045 5
+20190717 2 4 511438 2
+20190718 3 3 8470 3
+20190719 7 7 41441 4
+20190720 11 11 42457 9
+20190721 9 93 5819224 4
+20190722 7 7 49823 5
+20190723 2 2 8470 2
+20190724 6 6 27849 5
+20190725 3 3 21087 3
+20190726 12 66 2227191 6
+20190727 7 23 424164 7
+20190728 8 8 63992 5
+20190729 6 6 37206 4
+20190730 3 3 29469 3
+20190731 15 24 1323395 7
+END_DAY
+
+# Session range - Number of visits
+BEGIN_SESSION 3
+2mn-5mn 1
+30s-2mn 1
+0s-30s 148
+END_SESSION
+
+# URL - Pages - Bandwidth - Entry - Exit
+# The 25 first Pages must be first (order not required for others)
+BEGIN_SIDER 8
+/ 126 768042 113 91
+/contact.html 97 632539 35 48
+/about.html 11 59254 0 4
+/fonts/fontawesome-webfont.woff 6 541878 0 3
+/services.html 5 23656 0 1
+/specials.html 5 11688 1 0
+/fonts/fontawesome-webfont.woff2 3 215679 0 2
+/.well-known/acme-challenge/DEWm3_g96QIgnGDQ_-l_dDGn4M-kvSYYOYmAnC1PKtk 1 107 1 1
+END_SIDER

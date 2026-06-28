@@ -1,0 +1,55 @@
+Return-Path: <>
+Delivered-To: awlj2rhpkbeo@p3plzcpnl504458.prod.phx3.secureserver.net
+Received: from p3plzcpnl504458.prod.phx3.secureserver.net
+	by p3plzcpnl504458.prod.phx3.secureserver.net with LMTP
+	id 6AO4C3UidmikaAsAR1AwtA
+	(envelope-from <>)
+	for <awlj2rhpkbeo@p3plzcpnl504458.prod.phx3.secureserver.net>; Tue, 15 Jul 2025 02:42:13 -0700
+Return-path: <>
+Envelope-to: awlj2rhpkbeo@p3plzcpnl504458.prod.phx3.secureserver.net
+Delivery-date: Tue, 15 Jul 2025 02:42:13 -0700
+Received: from mailnull by p3plzcpnl504458.prod.phx3.secureserver.net with local (Exim 4.98.2)
+	id 1ubcAv-000000038oY-0O8h
+	for awlj2rhpkbeo@p3plzcpnl504458.prod.phx3.secureserver.net;
+	Tue, 15 Jul 2025 02:42:13 -0700
+Auto-Submitted: auto-replied
+From: Mail Delivery System <Mailer-Daemon@p3plzcpnl504458.prod.phx3.secureserver.net>
+To: awlj2rhpkbeo@p3plzcpnl504458.prod.phx3.secureserver.net
+References: <E1ubcAu-000000038oP-0gCb@p3plzcpnl504458.prod.phx3.secureserver.net>
+Subject: Mail failure - rejected by local scanning code
+Message-Id: <E1ubcAv-000000038oY-0O8h@p3plzcpnl504458.prod.phx3.secureserver.net>
+Date: Tue, 15 Jul 2025 02:42:13 -0700
+
+A message that you sent was rejected by the local scanning code that
+checks incoming messages on this system. The following error was given:
+
+  This message was classified as SPAM and may not be delivered
+
+------ This is a copy of your message, including all the headers. ------
+
+Received: from awlj2rhpkbeo by p3plzcpnl504458.prod.phx3.secureserver.net with local (Exim 4.98.2)
+	(envelope-from <awlj2rhpkbeo@p3plzcpnl504458.prod.phx3.secureserver.net>)
+	id 1ubcAu-000000038oP-0gCb
+	for aandeautoservices@gmail.com;
+	Tue, 15 Jul 2025 02:42:12 -0700
+To: aandeautoservices@gmail.com
+Subject: =?utf-8?Q?A_message_from_your_site_visitor_Adelia_Nason?=
+From: 
+Mime-Version: 1.0
+X-Mailer: Php_libMail_v_2.0(webi.ru)
+Content-Type: text/plain; charset=utf-8
+Content-Transfer-Encoding: base64
+Message-Id: <E1ubcAu-000000038oP-0gCb@p3plzcpnl504458.prod.phx3.secureserver.net>
+Date: Tue, 15 Jul 2025 02:42:12 -0700
+
+VmlzaXRvcjogQWRlbGlhIE5hc29uCgpFbWFpbCBBZGRyZXNzOiBhZGVsaWFAY3J5c3RhbGxjbGVh
+cmNyZXcuY29tCgpQaG9uZSBOdW1iZXI6IDkwNDgzMTg2OTIKCk1lc3NhZ2U6IEhpLApJZiB5b3Ug
+YXJlIGxvb2tpbmcgZm9yIGEgcmVsaWFibGUgY2xlYW5pbmcgY29tcGFueSB3aXRoIGFuIGV4dHJl
+bWVseSBsb3cgYXR0cml0aW9uIHJhdGUsIHdlIHNob3VsZCB0YWxrLiBQYXJ0bmVyaW5nIHdpdGgg
+dXMgaXNu4oCZdCBqdXN0IGFib3V0IG1ha2luZyB5b3VyIGJ1c2luZXNzIGxvb2sgZnJlc2ggYW5k
+IGNsZWFuLCBidXQgbWFraW5nIGEgcHJvYWN0aXZlIGludmVzdG1lbnQgaW4gdGhlIHNhZmV0eSBh
+bmQgaGVhbHRoIG9mIHlvdXIgY3VzdG9tZXJzIGFuZCBzdGFmZi4KTWF5IHdlIGdpdmUgeW91IGEg
+ZmFjaWxpdHkgZXZhbHVhdGlvbiBhbmQgdXBkYXRlZCBjbGVhbmluZyBxdW90ZT8KSGF2ZSBhIGdy
+ZWF0IGRheSEKCkFkZWxpYSBOYXNvbgpQcmVzaWRlbnQKQ3J5c3RhbCBDbGVhciBDcmV3CmFkZWxp
+YUBjcnlzdGFsbGNsZWFyY3Jldy5jb20KClJlc3BvbmQgd2l0aCBzdG9wIHRvIG9wdG91dC4K
+

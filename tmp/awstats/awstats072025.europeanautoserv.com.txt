@@ -1,0 +1,797 @@
+AWSTATS DATA FILE 7.9 (build 20230108)
+# If you remove this file, all statistics for date 202507 will be lost/reset.
+# Last config file used to build this data file was /home/awlj2rhpkbeo/tmp/awstats/awstats.europeanautoserv.com.conf.
+
+# Position (offset in bytes) in this file for beginning of each section for
+# direct I/O access. If you made changes somewhere in this file, you should
+# also remove completely the MAP section (AWStats will rewrite it at next
+# update).
+BEGIN_MAP 28
+POS_GENERAL 2055                
+POS_TIME 2722                
+POS_VISITOR 12606               
+POS_DAY 21935               
+POS_DOMAIN 3520                
+POS_LOGIN 3982                
+POS_ROBOT 4137                
+POS_WORMS 4372                
+POS_EMAILSENDER 4503                
+POS_EMAILRECEIVER 4646                
+POS_SESSION 22244               
+POS_FILESIZE 23620               
+POS_SIDER 22422               
+POS_FILETYPES 4781                
+POS_DOWNLOADS 5017                
+POS_OS 9963                
+POS_BROWSER 10205               
+POS_SCREENSIZE 10892               
+POS_UNKNOWNREFERER 10966               
+POS_UNKNOWNREFERERBROWSER 11209               
+POS_ORIGIN 11447               
+POS_SEREFERRALS 11587               
+POS_PAGEREFS 11772               
+POS_SEARCHWORDS 11994               
+POS_KEYWORDS 12146               
+POS_MISC 2385                
+POS_ERRORS 12205               
+POS_CLUSTER 3838                
+POS_SIDER_404 12297               
+END_MAP
+
+# LastLine    = Date of last record processed - Last record line number in last log - Last record offset in last log - Last record signature value
+# FirstTime   = Date of first visit for history file
+# LastTime    = Date of last visit for history file
+# LastUpdate  = Date of last update - Nb of parsed records - Nb of parsed old records - Nb of parsed new records - Nb of parsed corrupted - Nb of parsed dropped
+# TotalVisits = Number of visits
+# TotalUnique = Number of unique visitors
+# MonthHostsKnown   = Number of hosts known
+# MonthHostsUnKnown = Number of hosts unknown
+BEGIN_GENERAL 8
+LastLine 20250801011347 74 16815 15430284369520
+FirstTime 0
+LastTime 20250731233904
+LastUpdate 20250801060216 74 0 73 0 0
+TotalVisits 323                 
+TotalUnique 234                 
+MonthHostsKnown 0                   
+MonthHostsUnknown 237                 
+END_GENERAL
+
+# Misc ID - Pages - Hits - Bandwidth
+BEGIN_MISC 10
+RealPlayerSupport 0 0 0
+QuickTimeSupport 0 0 0
+WindowsMediaPlayerSupport 0 0 0
+DirectorSupport 0 0 0
+JavascriptDisabled 0 0 0
+TotalMisc 0 0 0
+AddToFavourites 0 33 0
+FlashSupport 0 0 0
+PDFSupport 0 0 0
+JavaEnabled 0 0 0
+END_MISC
+
+# Hour - Pages - Hits - Bandwidth - Not viewed Pages - Not viewed Hits - Not viewed Bandwidth
+BEGIN_TIME 24
+0 21 230 2762933 155 178 31537
+1 13 13 155080 80 99 18458
+2 13 13 155093 99 108 17292
+3 9 9 107485 86 93 15246
+4 18 18 215172 57 76 15257
+5 15 15 179156 111 136 24194
+6 19 19 226597 110 123 33447
+7 36 36 430889 63 70 15092
+8 8 8 95601 67 80 17100
+9 33 34 406722 71 85 39119
+10 14 14 167258 44 48 8375
+11 9 9 107442 64 69 15234
+12 18 18 203541 71 79 14183
+13 9 9 107118 125 136 14416
+14 16 16 191404 95 102 15629
+15 11 11 131369 136 141 681280
+16 19 20 238638 79 90 12259
+17 13 13 154793 68 71 22722
+18 15 17 203451 64 72 13568
+19 12 12 143414 175 231 52673
+20 22 22 263018 70 78 14658
+21 19 20 239152 73 88 41391
+22 11 11 131381 71 78 16672
+23 16 16 190966 262 270 52738
+END_TIME
+
+# Domain - Pages - Hits - Bandwidth
+# The 25 first Pages must be first (order not required for others)
+BEGIN_DOMAIN 17
+jp 149 149 1779230
+cn 101 102 1217775
+us 45 257 3074195
+ro 24 24 287613
+cl 17 18 215466
+ru 15 15 179429
+gb 10 10 119223
+se 4 4 47728
+ca 4 4 48049
+ua 4 4 47821
+nl 4 4 47569
+in 4 4 47789
+cz 2 2 23948
+de 2 2 23825
+za 2 2 24068
+it 1 1 11975
+sc 1 1 11970
+END_DOMAIN
+
+# Cluster ID - Pages - Hits - Bandwidth
+BEGIN_CLUSTER 0
+END_CLUSTER
+
+# Login - Pages - Hits - Bandwidth - Last visit
+# The 10 first Pages must be first (order not required for others)
+BEGIN_LOGIN 0
+END_LOGIN
+
+# Robot ID - Hits - Bandwidth - Last visit - Hits on robots.txt
+# The 25 first Hits must be first (order not required for others)
+BEGIN_ROBOT 3
+no_user_agent 57 683428 20250726063251 0
+nbot 4 47830 20250729210058 2
+scrapy 1 12002 20250725175308 0
+END_ROBOT
+
+# Worm ID - Hits - Bandwidth - Last visit
+# The 5 first Hits must be first (order not required for others)
+BEGIN_WORMS 0
+END_WORMS
+
+# EMail - Hits - Bandwidth - Last visit
+# The 20 first Hits must be first (order not required for others)
+BEGIN_EMAILSENDER 0
+END_EMAILSENDER
+
+# EMail - Hits - Bandwidth - Last visit
+# The 20 first hits must be first (order not required for others)
+BEGIN_EMAILRECEIVER 0
+END_EMAILRECEIVER
+
+# Files type - Hits - Bandwidth - Bandwidth without compression - Bandwidth after compression
+BEGIN_FILETYPES 10
+txt 1 12010 0 0
+gz 97 1166225 0 0
+xml 27 323914 0 0
+js 2 24206 0 0
+md 1 11893 0 0
+html 354 4215359 0 0
+php 7 83747 0 0
+gif 1 12002 0 0
+pdf 1 11977 0 0
+zip 112 1346340 0 0
+END_FILETYPES
+
+# Downloads - Hits - Bandwidth
+BEGIN_DOWNLOADS 211
+/lambda.tar.gz 1 0 12023
+/server.tar.gz 1 0 12023
+/logs.zip 1 0 12018
+/v1.zip 1 0 12016
+/back_up.tar.gz 1 0 12029
+/configuration.zip 1 0 12032
+/apis.tar.gz 1 0 12021
+/data.zip 1 0 12018
+/main.tar.gz 1 0 12021
+/views.tar.gz 1 0 12022
+/database.tar.gz 1 0 12025
+/bin.zip 1 0 12017
+/website.zip 1 0 12026
+/package.zip 1 0 12021
+/backup_2.zip 1 0 12027
+/dbase.zip 1 0 12024
+/v2.zip 1 0 12016
+/source.zip 1 0 12020
+/css.zip 1 0 12017
+/backup.tar.gz 1 0 12023
+/wp-includes/ID3/license.txt 1 0 12010
+/support.zip 1 0 12021
+/backup_3.zip 1 0 12027
+/build.tar.gz 1 0 12022
+/Release.zip 1 0 12026
+/.github.tar.gz 1 0 12024
+/base.tar.gz 1 0 12021
+/conf/conf.tar.gz 1 0 12033
+/wwwroot.tar.gz 1 0 12024
+/websites.tar.gz 1 0 12025
+/webapps.tar.gz 1 0 12024
+/backup_4.zip 1 0 12027
+/vendor.tar.gz 1 0 12023
+/apps.tar.gz 1 0 12021
+/site.zip 1 0 12018
+/conf.tar.gz 1 0 12021
+/dump.zip 1 0 12018
+/internal.tar.gz 1 0 12025
+/template.zip 1 0 12022
+/inetpub.zip 1 0 12026
+/home.tar.gz 1 0 12021
+/tmp.zip 1 0 12017
+/theme.zip 1 0 12019
+/cms.zip 1 0 12017
+/public.tar.gz 1 0 12023
+/db.tar.gz 1 0 12019
+/.git.tar.gz 1 0 12021
+/web.tar.gz 1 0 12020
+/configs.tar.gz 1 0 12024
+/ec2.zip 1 0 12017
+/index.zip 1 0 12024
+/tests.tar.gz 1 0 12022
+/upload.zip 1 0 12025
+/temporary.zip 1 0 12023
+/htdocs.zip 1 0 12020
+/log.tar.gz 1 0 12020
+/assets.zip 1 0 12025
+/temp.zip 1 0 12018
+/lite.zip 1 0 12018
+/database.zip 1 0 12022
+/db.zip 1 0 12016
+/mysql.zip 1 0 12019
+/core.zip 1 0 12018
+/backend.zip 1 0 12021
+/admin.tar.gz 1 0 12022
+/configuration.tar.gz 1 0 12030
+/uploads.tar.gz 1 0 12024
+/config.zip 1 0 12020
+/smtp.zip 1 0 12023
+/mail.zip 1 0 12018
+/tmp.tar.gz 1 0 12020
+/backup_2.tar.gz 1 0 12025
+/mailer.tar.gz 1 0 12023
+/node_modules.zip 1 0 12026
+/cms.tar.gz 1 0 12020
+/backup_old.tar.gz 1 0 12027
+/archive.tar.gz 1 0 12024
+/sqllite.zip 1 0 12021
+/html.zip 1 0 12018
+/ec2.tar.gz 1 0 12020
+/test.zip 1 0 12018
+/web.zip 1 0 12017
+/log.zip 1 0 12017
+/dist.zip 1 0 12018
+/backup_4.tar.gz 1 0 12030
+/secrets.tar.gz 1 0 12024
+/administrators.zip 1 0 12028
+/dbadmin.tar.gz 1 0 12024
+/Archive.tar.gz 1 0 12024
+/conf/conf.zip 1 0 12030
+/private.tar.gz 1 0 12024
+/administration.zip 1 0 12033
+/internal.zip 1 0 12022
+/backup_3.tar.gz 1 0 12025
+/v2.tar.gz 1 0 12019
+/websites.zip 1 0 12022
+/backups.zip 1 0 12021
+/users.zip 1 0 12024
+/ftp.zip 1 0 12022
+/bin.tar.gz 1 0 12020
+/v1.tar.gz 1 0 12019
+/template.tar.gz 1 0 12025
+/root.tar.gz 1 0 12021
+/css.tar.gz 1 0 12020
+/dbdump.tar.gz 1 0 12023
+/env.zip 1 0 12017
+/templates.zip 1 0 12023
+/dbdump.zip 1 0 12025
+/site.tar.gz 1 0 12021
+/conf.zip 1 0 12018
+/apps.zip 1 0 12018
+/lib.zip 1 0 12017
+/base.zip 1 0 12018
+/views.zip 1 0 12019
+/os.zip 1 0 12016
+/db_backup.tar.gz 1 0 12026
+/index.php.zip 1 0 12023
+/credentials.zip 1 0 12025
+/backups.tar.gz 1 0 12024
+/dashboard.tar.gz 1 0 12031
+/backup_1.tar.gz 1 0 12025
+/.git.zip 1 0 12018
+/secrets.zip 1 0 12021
+/old.tar.gz 1 0 12020
+/dbadmin.zip 1 0 12026
+/s3.zip 1 0 12016
+/wp.zip 1 0 12016
+/api.tar.gz 1 0 12025
+/private.zip 1 0 12021
+/Archive.zip 1 0 12021
+/dbase.tar.gz 1 0 12022
+/home.zip 1 0 12018
+/controllers.zip 1 0 12025
+/sql.tar.gz 1 0 12020
+/apis.zip 1 0 12023
+/data.tar.gz 1 0 12021
+/main.zip 1 0 12018
+/build.zip 1 0 12019
+/logs.tar.gz 1 0 12021
+/php.zip 1 0 12017
+/node_modules.tar.gz 1 0 12029
+/archive.zip 1 0 12021
+/mailer.zip 1 0 12020
+/theme.tar.gz 1 0 12022
+/backend.tar.gz 1 0 12024
+/uploads.zip 1 0 12021
+/config.tar.gz 1 0 12023
+/aws.tar.gz 1 0 12020
+/www.zip 1 0 12017
+/src.zip 1 0 12017
+/assets.tar.gz 1 0 12023
+/index.tar.gz 1 0 12022
+/tests.zip 1 0 12019
+/wordpress.zip 1 0 12023
+/public_html.tar.gz 1 0 12028
+/app.tar.gz 1 0 12020
+/sql.zip 1 0 12017
+/htdocs.tar.gz 1 0 12023
+/mysql.tar.gz 1 0 12022
+/templates.tar.gz 1 0 12026
+/configs.zip 1 0 12021
+/php.tar.gz 1 0 12020
+/public.zip 1 0 12020
+/admin.zip 1 0 12019
+/db_backup.zip 1 0 12023
+/backup_1.zip 1 0 12022
+/root.zip 1 0 12018
+/index.php.tar.gz 1 0 12026
+/aws.zip 1 0 12017
+/images/forms.pdf 1 0 11977
+/vendor.zip 1 0 12025
+/src.tar.gz 1 0 12020
+/creds.zip 1 0 12019
+/dashboard.zip 1 0 12023
+/www.tar.gz 1 0 12020
+/support.tar.gz 1 0 12024
+/Release.tar.gz 1 0 12024
+/credentials.tar.gz 1 0 12028
+/app.zip 1 0 12017
+/webapps.zip 1 0 12026
+/.github.zip 1 0 12021
+/wwwroot.zip 1 0 12021
+/backup.zip 1 0 12025
+/smtp.tar.gz 1 0 12021
+/source.tar.gz 1 0 12023
+/mail.tar.gz 1 0 12021
+/env.tar.gz 1 0 12020
+/output.zip 1 0 12025
+/lib.tar.gz 1 0 12020
+/bak.zip 1 0 12022
+/core.tar.gz 1 0 12021
+/controllers.tar.gz 1 0 12028
+/temp.tar.gz 1 0 12021
+/wp.tar.gz 1 0 12019
+/s3.tar.gz 1 0 12019
+/website.tar.gz 1 0 12024
+/images.zip 1 0 12020
+/package.tar.gz 1 0 12024
+/sqlite.zip 1 0 12020
+/back_up.zip 1 0 12021
+/dist.tar.gz 1 0 12021
+/public_html.zip 1 0 12025
+/backup_old.zip 1 0 12024
+/users.tar.gz 1 0 12022
+/test.tar.gz 1 0 12021
+/old.zip 1 0 12017
+/api.zip 1 0 12017
+/html.tar.gz 1 0 12021
+/server.zip 1 0 12020
+/wordpress.tar.gz 1 0 12026
+/lambda.zip 1 0 12025
+END_DOWNLOADS
+
+# OS ID - Hits
+BEGIN_OS ID - Hits - Pages 13
+android12 1 1
+linux 1 1
+android10 1 1
+Unknown 1 1
+ios_iphone 298 297
+win10 286 75
+androidnougat 3 3
+win8.1 1 1
+macosx15 4 4
+macosx10 2 0
+macosx 2 2
+macos12 2 2
+linuxubuntu 1 1
+END_OS
+
+# Browser ID - Hits - Pages
+BEGIN_BROWSER 30
+edge44 1 1
+chrome90.0.4430.85 3 3
+chrome116.0.5845.96 1 1
+chrome39.0.2171.95 2 0
+chrome83.0.4103.61 2 1
+Unknown 1 1
+chrome112.0.5615.138 1 1
+safari17.3.1 1 1
+firefox31.0 1 1
+chrome78.0.3904.108 19 19
+safari15.4 2 2
+chrome114.0.5735.134 1 1
+chrome103.0.5060.53 1 1
+chrome123.0.0.0 209 0
+chrome127.0.0 1 1
+chrome131.0.0.0 11 11
+chrome100.0.4896.127 2 2
+chrome114.0.0.0 1 1
+chrome103.0.5060.134 1 1
+chrome103.0.0.0 1 1
+chrome63.0.3239.132 6 6
+chrome80.0.3987.119 1 1
+chrome129.0.0.0 4 4
+chrome130.0.0.0 11 11
+chrome60.0.3112.107 3 3
+chrome78.0.3904.62 1 1
+safari17.5 1 1
+safari13.0.3 298 297
+chrome95.0.4638.69 15 14
+opera89.0.4447.51 1 1
+END_BROWSER
+
+# Screen size - Hits
+BEGIN_SCREENSIZE 0
+END_SCREENSIZE
+
+# Unknown referer OS - Last visit date
+BEGIN_UNKNOWNREFERER 1
+Hello_from_Palo_Alto_Networks,_find_out_more_about_our_scans_in_https://docs-cortex.paloaltonetworks.com/r/1/Cortex-Xpanse/Scanning-activity 20250728222513
+END_UNKNOWNREFERER
+
+# Unknown referer Browser - Last visit date
+BEGIN_UNKNOWNREFERERBROWSER 1
+Hello_from_Palo_Alto_Networks,_find_out_more_about_our_scans_in_https://docs-cortex.paloaltonetworks.com/r/1/Cortex-Xpanse/Scanning-activity 20250728222513
+END_UNKNOWNREFERERBROWSER
+
+# Origin - Pages - Hits 
+BEGIN_ORIGIN 6
+From0 173 386
+From1 6 6
+From2 3 3
+From3 114 114
+From4 93 94
+From5 0 0
+END_ORIGIN
+
+# Search engine referers ID - Pages - Hits
+BEGIN_SEREFERRALS 2
+www_google_com_au 2 2
+www_google_com 1 1
+END_SEREFERRALS
+
+# External page referers - Pages - Hits
+# The 25 first Pages must be first (order not required for others)
+BEGIN_PAGEREFS 2
+http://www.europeanauto.services 62 62
+http://europeanauto.services 52 52
+END_PAGEREFS
+
+# Search keyphrases - Number of search
+# The 10 first number of search must be first (order not required for others)
+BEGIN_SEARCHWORDS 0
+END_SEARCHWORDS
+
+# Search keywords - Number of search
+# The 25 first number of search must be first (order not required for others)
+BEGIN_KEYWORDS 0
+END_KEYWORDS
+
+# Errors - Hits - Bandwidth
+BEGIN_ERRORS 1
+302 2506 451865
+END_ERRORS
+
+# URL with 404 errors - Hits - Last URL referrer
+BEGIN_SIDER_404 0
+END_SIDER_404
+
+# Host - Pages - Hits - Bandwidth - Last visit date - [Start date of last visit] - [Last page of last visit]
+# [Start date of last visit] and [Last page of last visit] are saved only if session is not finished
+# The 25 first Hits must be first (order not required for others)
+BEGIN_VISITOR 237
+85.204.70.100 19 19 227813 20250731073046
+191.96.227.229 14 15 179729 20250728092307
+139.155.139.22 5 5 59782 20250730091221
+43.143.248.236 5 5 59653 20250731201456
+129.28.14.231 5 5 59695 20250730130852
+43.130.139.177 4 4 47957 20250726172401
+82.156.68.74 4 4 47569 20250730160808
+170.106.152.218 4 4 47720 20250729214515
+132.232.144.200 4 4 47569 20250727160335
+114.117.233.112 4 4 47753 20250731232103
+203.2.64.59 4 4 47751 20250728011515
+188.126.94.240 3 3 35812 20250730000402
+43.157.168.43 3 3 35657 20250730160957
+132.232.165.4 3 3 35873 20250726181258
+185.39.19.49 3 3 35933 20250730100626
+43.157.172.39 3 3 35877 20250730205139
+43.157.95.131 3 3 35861 20250731233904
+110.40.186.63 3 3 35925 20250731101724
+5.254.26.37 3 3 35943 20250726184510
+118.195.153.213 3 3 35632 20250727220744
+185.39.19.43 3 3 35894 20250730103638
+43.157.188.74 3 3 35865 20250729200134
+49.232.151.112 3 3 35931 20250730002149
+185.39.19.97 3 3 35874 20250726054849
+182.43.70.143 3 3 35759 20250731043906
+111.172.249.49 2 2 24019 20250725202720
+43.130.9.111 2 2 23885 20250729050829
+43.153.87.54 2 2 23900 20250730033328
+119.45.20.16 2 2 23790 20250727064319
+43.130.100.35 2 2 24047 20250731045358
+23.239.27.53 1 1 11992 20250731202130
+119.96.24.54 2 2 23840 20250730033559
+43.130.131.18 1 1 11965 20250729030255
+120.71.59.24 1 1 11969 20250722193433
+43.156.156.96 2 2 23869 20250724124215
+101.33.66.34 2 2 23815 20250725000014
+182.40.104.255 2 2 23935 20250726151716
+43.157.158.178 1 1 11989 20250728025609
+43.167.239.66 1 1 12060 20250731041400
+43.153.107.22 1 1 11888 20250729002842
+43.157.149.188 1 1 11888 20250730032419
+43.153.123.3 2 2 23906 20250729123300
+43.167.245.18 1 1 11974 20250730223830
+43.157.150.69 1 1 11940 20250723114546
+170.106.197.109 2 2 23766 20250725021958
+87.249.132.183 1 1 12022 20250728202541
+43.135.145.77 1 1 11905 20250729105412
+43.157.22.57 2 2 23859 20250730171625
+43.166.253.94 1 1 12000 20250726001637
+43.166.255.122 2 2 23946 20250725211201
+43.157.174.69 1 1 11930 20250728145321
+43.157.170.13 2 2 23757 20250731023337
+43.157.43.147 1 1 11824 20250722171114
+180.102.134.69 2 2 23784 20250728165720
+170.106.143.6 1 1 11996 20250728234139
+170.106.107.87 1 1 11956 20250725135138
+43.135.130.202 2 2 23873 20250724175708
+43.156.202.34 1 1 11976 20250727234248
+43.159.143.190 1 1 11863 20250728173845
+50.62.200.99 0 209 2512565 
+43.164.196.57 2 2 23889 20250724195440
+182.42.104.32 2 2 23894 20250730212554
+81.0.247.156 1 1 11926 20250724063132
+101.32.208.70 1 1 11789 20250722154720
+170.106.15.3 1 1 11896 20250727043909
+121.4.97.180 1 1 11969 20250723123231
+43.166.244.251 2 2 23885 20250726124425
+182.44.12.37 1 1 11899 20250726024345
+43.153.123.4 1 1 11914 20250731040550
+43.154.250.181 1 1 11945 20250728201948
+182.44.10.67 1 1 11991 20250729210727
+170.106.165.76 2 2 23756 20250731203300
+86.106.74.247 2 2 23857 20250729214543
+129.226.93.214 1 1 11939 20250725064206
+43.135.144.126 1 1 12021 20250730120732
+182.42.105.85 1 1 11908 20250729053153
+170.106.163.84 1 1 11881 20250729224427
+119.28.140.106 1 1 11974 20250729150450
+43.153.19.83 1 1 11961 20250729022222
+125.94.144.102 1 1 11931 20250728195925
+162.14.197.180 1 1 11885 20250729201721
+43.153.12.58 1 1 11946 20250730093118
+141.94.76.134 1 1 11940 20250723072934
+43.166.1.243 1 1 11968 20250727122348
+43.130.91.95 1 1 11901 20250724125856
+157.245.102.160 1 1 11927 20250724141246
+124.226.222.66 1 1 11899 20250730064628
+43.159.141.150 1 1 11929 20250723055054
+43.133.69.37 1 1 11899 20250726154702
+43.153.135.208 1 1 11975 20250724140110
+43.130.16.140 1 1 11941 20250728105010
+157.245.206.142 1 1 12042 20250722201015
+43.153.54.138 1 1 11925 20250730232551
+60.188.57.0 2 2 23861 20250731012955
+170.106.187.106 1 1 11880 20250724064216
+43.153.73.200 1 1 11970 20250722180424
+154.0.167.27 1 1 12063 20250726214322
+181.214.218.182 1 1 11887 20250725040714
+45.13.191.58 1 1 11947 20250730061059
+129.211.215.233 2 2 23924 20250729120046
+43.128.149.102 1 1 11999 20250731201915
+170.106.11.6 1 1 11863 20250730060325
+37.19.223.108 1 1 11977 20250729121313
+198.235.24.31 1 1 12010 20250728222513
+117.62.235.53 1 1 11926 20250722172224
+43.166.129.247 1 1 11870 20250725133850
+43.159.152.4 1 1 11960 20250729160629
+167.253.66.212 2 2 12062 20250731124351
+43.159.152.187 1 1 11890 20250730015525
+43.128.156.124 1 1 11939 20250728021145
+43.130.67.6 1 1 11895 20250724235738
+170.106.167.214 0 1 11977 
+49.51.72.76 1 1 11996 20250723165514
+212.112.19.21 1 1 11916 20250722230650
+222.79.104.23 2 2 23895 20250731075712
+43.165.70.220 2 2 23752 20250724003225
+185.39.19.48 1 1 11992 20250730010749
+43.155.195.141 1 1 12006 20250728203029
+43.163.104.54 2 2 23886 20250731005859
+43.167.241.46 1 1 12000 20250725143941
+113.219.218.197 1 1 11859 20250726172251
+43.130.40.120 2 2 23776 20250729081331
+194.164.54.162 1 1 11886 20250724064055
+49.51.253.83 1 1 11860 20250726070612
+43.157.50.58 1 1 11946 20250724204411
+43.135.145.117 1 1 11980 20250731174322
+36.41.75.167 2 2 23931 20250726090651
+34.80.73.80 0 2 24206 
+49.51.72.236 1 1 11941 20250723000100
+110.166.71.39 2 2 23845 20250730100314
+49.51.38.193 1 1 11953 20250730070812
+45.148.10.239 1 1 11942 20250724192417
+170.106.165.186 2 2 23885 20250729185706
+43.156.168.214 1 1 11853 20250727091121
+89.163.242.76 2 2 23825 20250724092701
+43.157.52.37 1 1 11856 20250728211544
+196.251.86.245 1 1 12005 20250724000538
+185.253.97.247 1 1 11880 20250724111213
+84.17.60.74 1 1 11975 20250722154408
+43.155.27.244 2 2 23853 20250728114933
+101.35.214.220 1 2 23895 20250730215404
+49.51.233.95 1 1 11885 20250726051129
+43.157.98.187 1 1 11910 20250730004314
+43.128.67.187 1 1 11910 20250728081740
+43.167.157.80 1 1 11925 20250726024142
+43.135.139.165 1 1 12065 20250729021447
+114.96.103.33 1 1 11940 20250724193651
+43.135.135.57 1 1 11956 20250725014636
+162.14.210.15 2 2 24031 20250722111713
+43.159.143.139 2 2 23891 20250729055743
+43.157.170.126 2 2 23894 20250725105047
+185.136.160.214 1 1 11986 20250731035724
+123.187.240.242 3 3 35924 20250730191150
+151.106.8.43 1 1 11971 20250729121124
+43.153.10.13 1 1 11964 20250729151552
+165.231.182.71 1 1 11970 20250724084112
+124.156.225.181 1 1 11971 20250728051829
+43.157.180.116 1 1 11907 20250725202534
+142.214.189.46 2 2 23981 20250730183232
+170.106.180.139 2 2 23854 20250722171614
+106.119.167.146 1 1 11965 20250727181250
+43.166.244.192 1 1 12025 20250730224916
+43.130.15.147 1 1 11956 20250727175650
+43.166.239.145 1 1 11929 20250722225010
+43.153.54.14 1 1 12015 20250730041347
+43.130.102.7 1 1 11935 20250724180832
+94.191.43.82 2 2 23939 20250731170859
+43.135.211.148 2 2 23859 20250730191841
+43.159.128.155 1 1 12026 20250725051140
+43.153.35.128 1 1 11980 20250726160223
+122.51.104.231 1 1 11905 20250724154558
+49.51.178.45 1 1 11850 20250722144547
+140.143.98.18 2 2 23936 20250723083247
+170.106.37.134 2 2 23914 20250730141018
+43.130.71.237 1 1 11915 20250731074415
+43.165.65.180 1 1 11981 20250722095734
+170.106.192.208 1 1 11858 20250727061402
+170.106.72.178 2 2 23880 20250727165921
+43.153.86.78 1 1 12019 20250724094556
+182.44.8.254 2 2 23820 20250731161957
+78.29.53.57 1 1 11931 20250727102122
+101.91.148.219 3 3 35787 20250727190058
+43.130.74.193 2 2 23878 20250731092022
+124.156.226.179 1 1 11883 20250729073249
+43.153.74.75 1 1 11900 20250725065032
+43.135.145.73 1 1 11891 20250726113912
+43.130.150.80 1 1 11919 20250727060657
+119.28.89.249 1 1 11946 20250725051523
+182.42.111.213 1 1 11995 20250724094316
+43.153.119.119 1 1 11954 20250728073035
+13.76.244.102 1 1 12016 20250731155857
+121.229.185.160 1 1 11945 20250725112310
+101.33.81.73 1 1 11926 20250727040840
+43.159.148.221 1 1 11900 20250727134744
+223.244.35.77 3 3 35961 20250730221731
+118.195.165.218 1 1 11999 20250722202415
+134.199.224.254 1 1 12058 20250724011929
+181.214.206.8 2 2 23850 20250727183145
+94.131.101.66 1 1 11940 20250729030550
+43.159.136.201 1 1 11914 20250728140059
+43.157.22.109 1 1 11986 20250722215506
+37.19.223.110 2 2 23904 20250726164954
+103.224.247.244 1 1 11999 20250731200416
+101.35.239.216 1 1 11992 20250730215348
+43.130.72.40 1 1 11838 20250723040204
+43.131.36.84 3 3 36030 20250729072357
+43.130.32.245 1 1 12021 20250730085207
+180.110.203.108 2 2 23930 20250727033501
+43.133.253.253 1 1 11880 20250725182926
+101.42.117.179 2 2 23814 20250725015254
+182.44.2.148 2 2 23914 20250726211615
+43.166.238.12 3 3 35613 20250731062207
+43.153.47.201 1 1 11935 20250729215247
+43.135.144.81 1 1 11990 20250727201229
+43.133.139.6 1 1 11931 20250725181014
+36.111.67.189 1 1 11951 20250728130354
+170.106.180.153 1 1 11965 20250722165352
+43.166.134.114 1 1 11865 20250731110537
+43.130.101.151 1 1 11920 20250731213050
+43.166.226.57 1 1 11823 20250724055736
+43.166.237.57 1 1 11979 20250727000841
+43.135.142.37 1 1 11960 20250725072442
+175.6.217.4 3 3 35779 20250729141205
+43.165.189.206 1 1 11916 20250724044042
+43.130.16.212 2 2 23779 20250731093343
+43.153.122.30 1 1 11955 20250730161949
+182.69.182.240 2 2 23848 20250731090055
+132.232.203.74 1 1 11955 20250728002520
+43.130.3.120 1 1 11991 20250731145010
+43.157.53.115 1 1 11941 20250727065055
+45.13.191.38 1 1 12078 20250730061100
+45.13.191.21 1 1 11868 20250730061102
+43.133.66.51 1 1 11938 20250722163731
+43.157.147.3 2 2 23991 20250727095056
+43.153.71.132 1 1 11960 20250724042604
+113.141.91.58 2 2 23856 20250723204806
+43.152.72.247 1 1 11926 20250726015856
+END_VISITOR
+
+# Date - Pages - Hits - Bandwidth - Visits
+BEGIN_DAY 10
+20250722 28 31 370619 26
+20250723 32 32 382479 29
+20250724 43 43 513177 39
+20250725 33 242 2906642 29
+20250726 37 37 442038 32
+20250727 36 36 429479 33
+20250728 49 50 597827 33
+20250729 33 33 393862 31
+20250730 43 44 525606 40
+20250731 55 55 645944 31
+END_DAY
+
+# Session range - Number of visits
+BEGIN_SESSION 4
+30s-2mn 1
+2mn-5mn 1
+30mn-1h 2
+0s-30s 319
+END_SESSION
+
+# URL - Pages - Bandwidth - Entry - Exit
+# The 25 first Pages must be first (order not required for others)
+BEGIN_SIDER 30
+/ 346 4119602 310 307
+/xmlrpc.php 4 47864 2 3
+/wp-admin/css/ 3 35985 3 3
+/wp/wp-includes/wlwmanifest.xml 2 23991 0 0
+/wp1/wp-includes/wlwmanifest.xml 2 23958 0 0
+/site/wp-includes/wlwmanifest.xml 2 24025 0 0
+/cms/wp-includes/wlwmanifest.xml 2 24023 0 1
+/test/wp-includes/wlwmanifest.xml 2 23960 0 0
+/shop/wp-includes/wlwmanifest.xml 2 23960 0 0
+/web/wp-includes/wlwmanifest.xml 2 24033 0 0
+/2019/wp-includes/wlwmanifest.xml 2 23995 0 0
+/blog/wp-includes/wlwmanifest.xml 2 23942 0 0
+/delpaths.php 1 11920 1 1
+/website/wp-includes/wlwmanifest.xml 1 12023 0 0
+/2020/wp-includes/wlwmanifest.xml 1 11965 0 0
+/README.md 1 11893 1 1
+/wp-includes/wlwmanifest.xml 1 11920 0 0
+/about.html 1 11948 1 1
+/uploaded_script.php 1 12058 1 1
+/services.html 1 11896 1 1
+/2018/wp-includes/wlwmanifest.xml 1 12030 0 0
+/gdftps.php 1 11905 1 1
+/media/wp-includes/wlwmanifest.xml 1 12035 0 0
+/wp-json/wp/v2/users/ 1 12078 1 1
+/news/wp-includes/wlwmanifest.xml 1 12030 0 0
+/2021/wp-includes/wlwmanifest.xml 1 11965 0 0
+/sito/wp-includes/wlwmanifest.xml 1 12034 0 1
+/wordpress/wp-includes/wlwmanifest.xml 1 12025 0 0
+/feed/ 1 11986 0 0
+/contact.html 1 11864 1 1
+END_SIDER
+
+# Payload Range - Payload Frequency
+BEGIN_FILESIZE 3
+100-500 2075
+0-44 465
+5K+ 664
+END_FILESIZE

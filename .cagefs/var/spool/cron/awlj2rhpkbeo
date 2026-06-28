@@ -1,0 +1,1 @@
+45 0 * * * "/home/awlj2rhpkbeo/.acme.sh"/acme.sh --cron --home "/home/awlj2rhpkbeo/.acme.sh" > /dev/null

@@ -1,0 +1,60 @@
+Return-Path: <>
+Delivered-To: awlj2rhpkbeo@p3plzcpnl504458.prod.phx3.secureserver.net
+Received: from p3plzcpnl504458.prod.phx3.secureserver.net
+	by p3plzcpnl504458.prod.phx3.secureserver.net with LMTP
+	id ozt2F74xoGnDwT4AR1AwtA
+	(envelope-from <>)
+	for <awlj2rhpkbeo@p3plzcpnl504458.prod.phx3.secureserver.net>; Thu, 26 Feb 2026 04:42:54 -0700
+Return-path: <>
+Envelope-to: awlj2rhpkbeo@p3plzcpnl504458.prod.phx3.secureserver.net
+Delivery-date: Thu, 26 Feb 2026 04:42:54 -0700
+Received: from mailnull by p3plzcpnl504458.prod.phx3.secureserver.net with local (Exim 4.99.1)
+	id 1vvZle-0000000HFvl-19FK
+	for awlj2rhpkbeo@p3plzcpnl504458.prod.phx3.secureserver.net;
+	Thu, 26 Feb 2026 04:42:54 -0700
+Auto-Submitted: auto-replied
+From: Mail Delivery System <Mailer-Daemon@p3plzcpnl504458.prod.phx3.secureserver.net>
+To: awlj2rhpkbeo@p3plzcpnl504458.prod.phx3.secureserver.net
+References: <E1vvZla-0000000HFuq-0BwG@p3plzcpnl504458.prod.phx3.secureserver.net>
+Subject: Mail failure - rejected by local scanning code
+Message-Id: <E1vvZle-0000000HFvl-19FK@p3plzcpnl504458.prod.phx3.secureserver.net>
+Date: Thu, 26 Feb 2026 04:42:54 -0700
+
+A message that you sent was rejected by the local scanning code that
+checks incoming messages on this system. The following error was given:
+
+  This message was classified as SPAM and may not be delivered
+
+------ This is a copy of your message, including all the headers. ------
+
+Received: from awlj2rhpkbeo by p3plzcpnl504458.prod.phx3.secureserver.net with local (Exim 4.99.1)
+	(envelope-from <awlj2rhpkbeo@p3plzcpnl504458.prod.phx3.secureserver.net>)
+	id 1vvZla-0000000HFuq-0BwG
+	for aandeautoservices@gmail.com;
+	Thu, 26 Feb 2026 04:42:50 -0700
+To: aandeautoservices@gmail.com
+Subject: =?utf-8?Q?A_message_from_your_site_visitor_Spencer_Weinerman?=
+From: 
+Mime-Version: 1.0
+X-Mailer: Php_libMail_v_2.0(webi.ru)
+Content-Type: text/plain; charset=utf-8
+Content-Transfer-Encoding: base64
+Message-Id: <E1vvZla-0000000HFuq-0BwG@p3plzcpnl504458.prod.phx3.secureserver.net>
+Date: Thu, 26 Feb 2026 04:42:50 -0700
+
+VmlzaXRvcjogU3BlbmNlciBXZWluZXJtYW4KCkVtYWlsIEFkZHJlc3M6IHNwZW5jZXJAd2ViZXJh
+bmRhc3NvY2lhdGVzbGxjLmNvbQoKUGhvbmUgTnVtYmVyOiA4MTg3NDA1NDk0CgpNZXNzYWdlOiBI
+aSwKCkRvZXMgeW91ciBidXNpbmVzcyBoYXZlIG91dHN0YW5kaW5nIG9yIHNsb3ctcGF5aW5nIGRl
+YnRzIHRoYXQgeW91IG5lZWQgdG8gY29sbGVjdCBvbj8gV2ViZXIgJiBBc3NvY2lhdGVzIGlzIGF0
+IHlvdXIgc2VydmljZToKCk5vIHNpZ251cCBvciBzdGFydHVwIGZlZXMKRXhwZXJpZW5jZWQgYW5k
+IHJlc3BlY3RmdWwgcmVwcmVzZW50YXRpdmVzCk1vZGVzdCBjb250aW5nZW50IHJhdGVzCk92ZXIg
+MzUgeWVhcnMgb2YgZXhwZXJpZW5jZQpDdXN0b21pemVkIHBheW1lbnQgcG9ydGFscyBhbmQgdGV4
+dCBtZXNzYWdpbmcgc2VydmljZXMKV2UgZnJvbnQgYWxsIGxpdGlnYXRpb24gYW5kIG1lY2hhbmlj
+IGxpZW4gY29zdHMKCklmIHlvdXIgY3VycmVudCBjb2xsZWN0aW9ucyBjb21wYW55IGlzbuKAmXQg
+cGVyZm9ybWluZyB0byB5b3VyIGV4cGVjdGF0aW9ucywgb3IgeW914oCZcmUgdGlyZWQgb2Ygc2Vu
+ZGluZyB5b3VyIGNvbGxlY3Rpb24gYXR0b3JuZXkgbW9uZXkgZm9yIGFuIHVua25vd24gcmVzdWx0
+LCBwbGVhc2UgcmVwbHkgdG8gdGhpcyBtZXNzYWdlIG9yIGNhbGwgdGhlIG51bWJlciBiZWxvdyB0
+byBsZWFybiBtb3JlLgoKU2luY2VyZWx5LAoKU3BlbmNlciBXZWluZXJtYW4KUHJlc2lkZW50Cldl
+YmVyICYgQXNzb2NpYXRlcwooODE4KSA3NDAtNTQ5NApzcGVuY2VyQHdlYmVyYW5kYXNzb2NpYXRl
+c2xsYy5jb20KClJlc3BvbmQgd2l0aCBzdG9wIHRvIG9wdG91dC4K
+
